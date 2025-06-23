@@ -1,0 +1,65 @@
+# Created 6/23/2025 by Moses Lytle - Initial import of website information of Bio and Appointments to YAML file
+
+name: "Eric Fosler-Lussier"
+title: "John I. Makhoul Professor and Acting Department Chair"
+
+typewriter_sections:
+
+  - id: "bio"
+    label: "Biography"
+    lines:
+      - "Eric Fosler-Lussier is the John I. Makhoul Professor and Acting Chair of CSE at The Ohio State University."
+      - "He also holds courtesy appointments in Linguistics and Biomedical Informatics at OSU."
+      - "He received a B.A.S. in Computer and Cognitive Science and a B.A. in Linguistics from the University of Pennsylvania in 1993."
+      - "He earned his Ph.D. from UC Berkeley in 1999 under the guidance of Prof. Nelson Morgan at ICSI."
+      - "Eric has served as a Member of Technical Staff at Bell Labs, Lucent Technologies."
+      - "He was a Visiting Researcher at Columbia University and a Visiting Professor at the University of Pennsylvania."
+
+  - id: "education"
+    label: "Education"
+    lines:
+      - "B.A.S. in Computer and Cognitive Science, University of Pennsylvania, 1993"
+      - "B.A. in Linguistics, University of Pennsylvania, 1993"
+      - "Ph.D. in Computer Science, UC Berkeley, 1999"
+
+  - id: "research"
+    label: "Research & Honors"
+    lines:
+      - "Eric Fosler-Lussier has published widely in speech and language processing."
+      - "He is a Fellow of the International Speech Communication Association."
+      - "He is also a Fellow of the IEEE."
+      - "He is a member of the Association for Computational Linguistics."
+
+  - id: "awards"
+    label: "Awards"
+    lines:
+      - "NSF CAREER Award (2006)"
+      - "Lumley Research Award, College of Engineering (2010, 2021)"
+      - "IEEE Signal Processing Society Best Paper Award (2011)"
+      - "IMIA Yearbook NLP Best Paper Award (2015, 2017)"
+
+  - id: "editorial"
+    label: "Editorial Roles"
+    lines:
+      - "Senior Area Editor for IEEE/ACM Transactions on Audio, Speech, and Language Processing"
+      - "Editorial Board Member, ACM Transactions on Speech and Language Processing"
+      - "Action Editor, Transactions of the Association for Computational Linguistics"
+      - "Chair (3 terms), IEEE Speech and Language Technical Committee (2019–2020)"
+      - "Co-Program Chair, NAACL 2012"
+  
+  - id: "appointments"
+    label: "Appointments"
+    lines:
+      - "1994–1999: Graduate Student Researcher, UC Berkeley and ICSI"
+      - "1999–2000: Postdoctoral Researcher, International Computer Science Institute"
+      - "2000–2002: Member of Technical Staff, Bell Labs Research, Lucent Technologies"
+      - "2003: Visiting Research Scientist, Dept. of Electrical Engineering, Columbia University"
+      - "2003–present: Member, Center for Cognitive Science, OSU"
+      - "2003–2010: Assistant Professor, CSE; Assistant Professor by Courtesy in Linguistics (since 2004)"
+      - "2010–2016: Associate Professor, CSE; Associate Professor by Courtesy in Linguistics and Biomedical Informatics (since 2016)"
+      - "Jan–May 2019: Visiting Professor, Dept. of Computer and Information Science, University of Pennsylvania"
+      - "2016–present: Professor, CSE; Professor by Courtesy in Linguistics and Biomedical Informatics, OSU"
+      - "2020–2023: Program Co-Director, Foundations of Data Science and AI, Translational Data Analytics Institute"
+      - "2021–present: Associate Chair for Academic Administration, Dept. of Computer Science and Engineering"
+      - "2025: Acting Department Chair, Dept. of Computer Science and Engineering"
+      - "2022–2026: John I. Makhoul Professor of Electrical and Computer Engineering"

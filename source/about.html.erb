@@ -1,0 +1,16 @@
+<!-- Created 6/23/2025 by Moses Lytle, Initial html page that contains information from Bio and Appointments section -->
+
+<main>
+    <h1><%= data.about.name %></h1>
+    <h2><%= data.about.title %></h2>
+    <hr>
+
+    <!-- Loop through every section in typewriter_sections -->
+    <% data.about.typewriter_sections.each do |section| %>
+        <h2><%= section.label %></h2>
+        <% section.lines.each do |line| %>
+            <p><%= line %></p>
+        <% end %>
+    <% end %>
+    
+</main>

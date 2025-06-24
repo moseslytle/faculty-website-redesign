@@ -1,3 +1,5 @@
+require_relative 'helpers/bibtex_helper'
+
 # Activate and configure extensions
 # https://middlemanapp.com/advanced/configuration/#configuring-extensions
 
@@ -38,6 +40,8 @@ activate :directory_indexes
 #     'Helping'
 #   end
 # end
+
+helpers BibtexHelper
 
 # Build-specific configuration
 # https://middlemanapp.com/advanced/configuration/#environment-specific-settings

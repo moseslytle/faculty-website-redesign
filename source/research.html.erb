@@ -1,0 +1,98 @@
+<!-- Created 06/24/2025 by Paulina Salazar, base HTML page that displays research and publications. -->
+
+<% main_research = data.research %> 
+
+<section id="<%= main_research.id %>">
+  <% main_research.research_sections.each do |section| %>
+    <% if section.id == "intro" %>
+      <h2><%= section.label %></h2>
+      <p><%= section.content %></p>
+
+      <% if section.links %>
+        <ul>
+          <% section.links.each do |link| %>
+            <li><a href="<%= link.url %>"><%= link.label %></a></li>
+          <% end %>
+        </ul>
+      <% end %>
+    <% end %>
+
+    <% if section.sub_sections %>
+      <% section.sub_sections.each do |sub| %>
+        <h2><%= sub.label %></h2>
+        <p><%= sub.content %></p>
+
+        <% if sub.links %>
+          <ul>
+            <% sub.links.each do |link| %>
+              <li>
+                <% if link.url %>
+                  <a href="<%= link.url %>"><%= link.label %></a>
+                <% elsif link.href %>
+                  <a href="<%= link.href %>" data-toggle="<%= link.data_toggle %>"><%= link.label %></a>
+                <% end %>
+              </li>
+            <% end %>
+          </ul>
+        <% end %>
+      <% end %>
+    <% end %>
+
+    <% if section.id == "papers" && section.papers %>
+      <h2><%= section.label %></h2>
+      <% section.papers.each do |paper| %>
+        <article>
+          <h3>
+            <% if paper.title.url && !paper.title.url.empty? %>
+              <a href="<%= paper.title.url %>"><%= paper.title.label %></a>
+            <% else %>
+              <%= paper.title.label %>
+            <% end %>
+          </h3>
+          <p><strong>Authors:</strong> <%= paper.authors %></p>
+          <p><strong>Conference:</strong> <%= paper.conference %></p>
+          <p><%= paper.summary %></p>
+
+          <% if paper.see_also %>
+            <p><strong>See also:</strong></p>
+            <ul>
+              <% paper.see_also.each do |ref| %>
+                <li>
+                  <%= ref.authors %> — 
+                  <% if ref.url && !ref.url.empty? %>
+                    <a href="<%= ref.url %>"><%= ref.label %></a>
+                  <% else %>
+                    <%= ref.label %>
+                  <% end %> (<%= ref.conference %>)
+                </li>
+              <% end %>
+            </ul>
+          <% end %>
+        </article>
+      <% end %>
+    <% end %>
+
+  <% end %>
+</section>
+
+<hr>
+
+<section id="all-publications">
+  <h2>All Publications</h2>
+  <% bibtex_entries_grouped.each do |year, entries| %>
+    <h3><%= year %></h3>
+    <ul>
+      <% entries.each do |entry| %>
+        <li>
+          <%= entry.author %> — 
+          <strong><%= entry[:title] %></strong>,
+          <%= entry[:journal] || entry[:booktitle] || entry[:publisher] %>,
+          <%= entry[:year] %>.
+          <% if entry[:url] %>
+            <a href="<%= entry[:url] %>">[link]</a>
+          <% end %>
+        </li>
+      <% end %>
+    </ul>
+  <% end %>
+</section>

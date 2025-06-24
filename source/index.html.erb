@@ -13,5 +13,29 @@ title: Eric Fosler-Lussier
       </p>
       <h1><%= data.index.name %></h1>
     </div>
+    
+    <div class="contact-list">
+      <% if data.index.contact %>
+        <% data.index.contact.each do |key, way| %>
+          <div class="contact-item">
+            <i class="<%= way.icon %>"></i>
+            <div class="contact-content">
+              <div class="contact-label"><%= key.capitalize %>:</div>
+              <div class="contact-value"><%= way.text %></div>
+            </div>
+          </div>
+        <% end %>
+      <% end %>
+    </div>
+
+    <div class="index-button-group">
+      <% if data.index.links %>
+        <% data.index.links.each do |key, link| %>
+          <a href="<%= link.link %>" hover-text="<%= link.text %>" target="_blank">
+            <i class="<%= link.icon %>"></i>
+          </a>
+        <% end %>
+      <% end %>
+    </div>
   </div>
 </div>

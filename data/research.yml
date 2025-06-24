@@ -1,0 +1,300 @@
+# Created 06/23/2025 by Paulina Salazar - saved the information from the Research and Publications to the YAML file.
+
+main_research:
+
+ id: "main-research"
+
+ research_sections:
+  - id: "intro"
+    label: "Introduction"
+    content: |
+     This page gives an overview of and links to recent research papers that
+     describe some of the research of my lab. The commentary for some papers gives links 
+     to follow-on work so that the reader can see the trajectories of the different research lines.
+     
+     My group's current research covers a number of topics in speech and natural language processing. 
+     The overall goal of my lab's research is to find meaningful ways to integrate acoustic, phonetic, lexical, 
+     and other linguistic insights into the speech recognition process through a combination of statistical 
+     modeling and data/error analysis. My goal is to train students to be flexible, independent thinkers who 
+     can apply statistical techniques to a range of language-related problems.
+
+    links:
+    - label: "my lab"
+      url: "http://www.cse.ohio-state.edu/slate"
+
+    - id: "join-lab"
+      label: "Joining the lab"
+      content: |
+       The Speech and Language Technologies Laboratory is a group of dynamic researchers who are interested in
+       mixing aspects of machine learning with speech and language processing.
+       
+       If you are not an OSU student, but want to apply: see my note on the application process to OSU.
+       If you are  current OSU student: see the "once you are at OSU" section of my note.
+
+      links:
+      - label: "Speech and Language Technologies Laboratory"
+        url: "http://www.cse.ohio-state.edu/slate"
+        
+      - label: "my note on the application process to OSU"
+        data_toggle: modal
+        href: "#exampleModal"
+
+      - label: "\"once you are at OSU\" section"
+        data_toggle: modal
+        href: "#exampleModal"
+
+    - id: "papers"
+      label: "Selected papers (with commentary)"
+      papers:
+      - authors: "D. Bagchi, P. Plantinga, A. Stiff, and E. Fosler-Lussier"
+        conference: "ICASSP 2018"
+        title: 
+         label: "Spectral feature mapping with mimic loss for robust speech recognition"
+         url: "https://arxiv.org/pdf/1803.09816.pdf"
+        summary: |
+         For the task of speech enhancement, local learning objectives are agnostic to phonetic structures 
+         helpful for speech recognition. We propose to add a global criterion to ensure de-noised speech is 
+         useful for downstream tasks like ASR. We first train a spectral classifier on clean speech to predict 
+         senone labels. Then, the spectral classifier is joined with our speech enhancer as a noisy speech 
+         recognizer. This model is taught to imitate the output of the spectral classifier alone on clean speech. 
+         This mimic loss is combined with the traditional local criterion to train the speech enhancer to produce 
+         de-noised speech. Feeding the de-noised speech to an off-the-shelf Kaldi training recipe for the CHiME-2 
+         corpus shows significant improvements in WER.
+        
+      - authors: "D. Newman-Griffis, A. Lai, and E. Fosler-Lussier"
+        conference: "Proceedings of the 3rd Workshop on Representation Learning for NLP, 2018"
+        title:
+         label: "Jointly embedding entities and text with distant supervision"
+         url: ""
+        summary: |
+         Learning representations for knowledge base entities and concepts is becoming increasingly important for 
+         NLP applications. However, recent entity embedding methods have relied on structured resources that are 
+         expensive to create for new domains and corpora. We present a distantly-supervised method for jointly 
+         learning embeddings of entities and text from an unnanotated corpus, using only a list of mappings between 
+         entities and surface forms. We learn embeddings from open-domain and biomedical corpora, and compare against 
+         prior methods that rely on human-annotated text or large knowledge graph structure. Our embeddings capture entity 
+         similarity and relatedness better than prior work, both in existing biomedical datasets and a new Wikipedia-based 
+         dataset that we release to the community. Results on analogy completion and entity sense disambiguation indicate 
+         that entities and words capture complementary information that can be effectively combined for downstream use.
+
+      - authors: "J.K. Kim, Y.B. Kim, R. Sarikaya, and E. Fosler-Lussier"
+        conference: "EMNLP 2017"
+        title:
+         label: "Cross-lingual transfer learning for POS tagging without cross-lingual resources"
+         url: ""
+        summary: |
+         Training a POS tagging model with crosslingual transfer learning usually requires linguistic knowledge and resources 
+         about the relation between the source language and the target language. In this paper, we introduce a cross-lingual 
+         transfer learning model for POS tagging without ancillary resources such as parallel corpora. The proposed cross-lingual 
+         model utilizes a common BLSTM that enables knowledge transfer from other languages, and private BLSTMs for language-specific 
+         representations. The cross-lingual model is trained with language-adversarial training and bidirectional language modeling as 
+         auxiliary objectives to better represent language-general information while not losing the information about a specific 
+         target language. Evaluating on POS datasets from 14 languages in the Universal Dependencies corpus, we show that the proposed 
+         transfer learning model improves the POS tagging performance of the target languages without exploiting any linguistic knowledge 
+         between the source language and the target language.
+
+      - authors: "Y. He and E. Fosler-Lussier"
+        conference: "Interspeech 2015, Dresden, Germany, 2015"
+        title:
+         label: "Segmental Conditional Random Fields with Deep Neural Networks as Acoustic Models for First-Pass Word Recognition"
+         url: "papers/scrf_word.pdf"
+        summary: |
+         In this line of research, my lab engaged in a series of studies to build automatic speech recognition systems using direct 
+         discriminative models that can combine correlated evidence of linguistic events. This work is the lastest step in this line 
+         of research: it provides a discriminative framework for modeling longer trajectories in speech through segmental models. 
+         The innovation in this particular paper is the first one-pass discriminative segmental model for word recognition (building on 
+         our previous work in phone recognition).  We show that the monophone-based model improves recognition over discriminatively 
+         trained monophone-based HMM and Frame-based CRF models for the Wall Street Journal read-speech task, and starts to approach 
+         triphone-based performance.  Thus, this serves as a good intermediate point in building systems that can start to compete with 
+         state-of-the-art systems.
+
+         See also:
+        see_also:
+        - authors: "Y. He and E. Fosler-Lussier"
+          label: "Efficient Segmental Conditional Random Fields for One-Pass Phone Recognition"
+          url: "papers/scrf_phone.pdf"
+          conference: "Interspeech 2012"
+      
+      - authors: "R. Prabhavalkar, E. Fosler-Lussier, and K. Livescu"
+        conference: "IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), 2011"
+        title:
+         label: "A Factored Conditional Random Field Model for Articulatory Feature Forced Transcription"
+         url: "papers/asru2011_prabhavalkar.pdf"
+        summary: |
+         Best Student Paper Award, Interspeech 2012
+         
+         This paper takes a slightly different approach to articulatory modeling than the Prabhavalkar work described above, starting 
+         from a [previous Dynamic Bayesian Network (DBN) approach](papers/jyothi_etal_ICASSP2011.pdf) and efficiently derives, as well 
+         as discriminatively trains, a weighted finite state transducer (WFST) representation for the articulatory feature-based model 
+         of pronunciation. We use the conditional independence assumptions imposed by the DBN to efficiently convert it into a sequence 
+         of WFSTs (factor FSTs) which, when composed, yield the same model as the DBN. We then introduce a linear model of the arc 
+         weights of the factor FSTs and discriminatively learn its weights using the averaged perceptron algorithm. We demonstrate the 
+         approach using a lexical access task in which we recognize a word given its surface realization. This work subsequently led to 
+         [discriminative training approaches for factorized WFSTs](http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html) 
+         that can be used even in standard WFST-based ASR systems.
+
+         See also:
+        see_also:
+        - authors: "P. Jyothi, K. Livescu, and E. Fosler-Lussier"
+          label: "Lexical access experiments with context-dependent articulatory feature-based model"
+          url: "papers/jyothi_etal_ICASSP2011.pdf"
+          conference: "ICASSP 2011"
+        - authors: "P. Jyothi, E. Fosler-Lussier, and K. Livescu"
+          label: "Discriminative Training of WFST Factors with Application to Pronunciation Modeling"
+          url: "http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html"
+          conference: "Proceedings of Interspeech, 2013"
+
+      - authors: "P. Jyothi, E. Fosler-Lussier, and K. Livescu"
+        conference: "Interspeech 2012"
+        title:
+         label: "Discriminatively learning factorized finite state pronunciation models from dynamic Bayesian networks"
+         url: "http://www.isca-speech.org/archive/interspeech_2012/i12_1063.html"
+        summary: |
+         Recognized as a Spotlight Poster at ASRU 2011 (voted as a top 3 poster in its session by the attendees)
+        
+         Segmental modeling can be thought of as a type of linguistic structural modeling (integrating linguistic structure over time).
+         Another linguistic-inspired modeling approach that we have experimented with, in conjunction with partners at Toyota Technological
+         Institute at Chicago, explicitly models articulator trajectories over time through a factored model -- unlike phone-based systems, 
+         this paradigm allows models of asynchrony which can account for different types of pronunciation variation commonly seen in 
+         continuous speech. In this paper, we use factorized Conditional Random Fields in order to learn patterns of asynchrony that can be
+         utilized in providing articulatory feature transcriptions that can be expensive to obtain manually. Our experiments show that the
+         transcriptions can better account for pronunciation variations observed by linguists in the Switchboard corpus. In subsequent papers, 
+         we were able to utilize this framework for acoustic-based keyword spotting, showing improvement over a HMM-based baseline.
+
+         See also:
+        see_also:
+        - authors: "R. Prabhavalkar, J. Keshet, K. Livescu, and E. Fosler-Lussier"
+          label: "Discriminative Spoken Term Detection with Limited Data"
+          url: "papers/prabhavalkar_etal_MLSLP2012.pdf"
+          conference: "Symposium on Machine Learning in Speech and Language Processing (MLSLP), 2012"
+        - authors: "R. Prabhavalkar, K. Livescu, E. Fosler-Lussier, J. Keshet"
+          label: "Discriminative Articulatory Models for Spoken Term Detection in Low-Resource Conversational Settings"
+          url: "papers/prabhavalkar_ICASSP2013.pdf"
+          conference: "Proceedings of ICASSP, 2013"
+
+      - authors: "W. Hartmann, A. Narayanan, E. Fosler-Lussier, and D. Wang"
+        conference: "IEEE Transactions on Acoustics, Speech, and Language Processing, 21:10, pp 1993-2005, Oct 2013"
+        title:
+         label: "A Direct Masking Approach to Robust ASR"
+         url: "papers/hartmann_taslp13.pdf"
+        summary: |
+         One line of research that we have followed is to use some of the discriminative techniques that we have developed in speech 
+         recognition in concert with speech separation techniques inspired by (and often in collaboration with) my colleague DeLiang Wang. 
+         The paper highlighted here was an outgrowth of this work, in which my student Billy Hartmann and I asked whether it was possible to use 
+         speech separation directly on noisy speech data to mask out noise without any reconstruction of the masked componenets in ASR.  Previously 
+         it was assumed that zero-energy "holes" would cause problems in spectrally-masked speech that was not reconstructed or where the missing 
+         components were not marginalized in the probability estimation.  The baseline for these latter techniques was usually just the recognition on 
+         the non-modified (noisy) speech.  In this paper we show that one can use masked speech data directly in recognition, and argue that this 
+         should be the "simple" baseline from which other techniques are based.
+
+         See also:
+        see_also:
+        - authors: "R. Prabhavalkar, Z. Jin, and E. Fosler-Lussier"
+          label: "Monaural Segregation of Voiced Speech using Discriminative Random Fields"
+          url: "http://www.isca-speech.org/archive/interspeech_2009/i09_0856.html"
+          conference: "Proceedings of Interspeech, Brighton, UK, 2009"
+        - authors: "W. Hartmann and E. Fosler-Lussier"
+          label: "Improved Model Selection for the ASR-Driven Binary Mask"
+          url: "http://www.isca-speech.org/archive/interspeech_2012/i12_1203.html"
+          conference: "Interspeech 2012" 
+        - authors: "W. Hartmann and E. Fosler-Lussier"
+          label: "ASR-Driven Top-Down Binary Mask Estimation Using Spectral Priors"
+          url: "papers/hartmann_icassp2012.pdf"
+          conference: "Proc. ICASSP, 2012"
+  
+      - authors: "P. Raghavan, E. Fosler-Lussier, N. Elhadad, and A. Lai"
+        conference: "Association for Computational Linguistics Annual Meeting, 2014"
+        title:
+         label: "Cross-narrative Temporal Ordering of Medical Events"
+         url: "http://acl2014.org/acl2014/P14-1/pdf/P14-1094.pdf"
+        summary: |
+         My group has also been active in NLP research, particularly in the domain of electronic health records (EHRs) in collaboration with Albert Lai 
+         in Biomedical Informatics.  This paper describes the culmination of several pieces of work, where we extract medical events from multiple 
+         clinical notes in an EHR, develop a timeline for each note, and then align the events across notes to create an overall summary timeline of the 
+         medical history.
+
+         See also:
+        see_also:
+        - authors: "P. Raghavan, E. Fosler-Lussier, and A. Lai"
+          label: "Temporal Classification of Medical Events"
+          url: "http://www.aclweb.org/anthology/W12-2404.pdf"
+          conference: "BioNLP 2012"
+        - authors: "P. Raghavan, E. Fosler-Lussier, and A. Lai"
+          label: "Exploring Semi-Supervised Coreference Resolution of Medical Concepts using Semantic and Temporal Features"
+          url: "http://www.aclweb.org/anthology/N12-1091"
+          conference: "North American Association for Computational Linguistics Annual Meeting - Human Language Technologies Conference (NAACL HLT 2012), 2012"
+      
+      - authors: "E. Fosler-Lussier, Y. He, P. Jyothi, and R. Prabhavalkar"
+        conference: "Proceedings of the IEEE, 101:5, pp 1054-1075, 2013"
+        title:
+         label: "Conditional Random Fields in Speech, Audio and Language Processing"
+         url: "papers/IEEE_CRF_SALP_FoslerEtalPreprint.pdf"
+        summary: |
+         I have also been active in developing review articles to help explain several current topics to wider audiences.  This invited paper gives a broad 
+         overview of Conditional Random Fields and their use in various processing tasks.
+
+         See also:
+        see_also:
+        - authors: "M.J.F. Gales, S. Watanabe, and E. Fosler-Lussier"
+          label: "Structured Discriminative Models for Speech Recognition"
+          url: "papers/segdisc_2012.pdf"
+          conference: "Signal Processing Magazine, 29:6, pp 70-81, Nov. 2012"
+        - authors: "K. Livescu, E. Fosler-Lussier, and F. Metze"
+          label: "Subword Modeling for Automatic Speech Recognition: Past, Present, and Emerging Approaches"
+          url: "papers/livescu_etal_SPM2012.pdf"
+          conference: "Signal Processing Magazine, 29:6, pp 44-57, Nov. 2012" 
+      
+      - authors: "J. Morris and E. Fosler-Lussier"
+        conference: "IEEE Transactions on Audio, Speech, and Language Processing, 16:3, pp 617-628, March 2008"
+        title:
+         label: "Conditional Random Fields for Integrating Local Discriminative Classifiers"
+         url: "papers/morris_taslp2008.pdf"
+        summary: |
+         Awarded IEEE Signal Processing Society Best Paper Award in 2010.
+
+         This paper details a model which can selectively pay attention to some phonological information and ignore other information using a discriminative model 
+         known as Conditional Random Fields (CRFs).  While CRFs had been used in a few studies prior to this work, the contribution of this paper was to examine their 
+         utility as feature combiners, combining posterior estimates of phone classes and phonological feature classes to improve TIMIT phone recognition.  We have 
+         continued this line of research since this paper, moving towards the first CRF-based [word recognition](http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html) 
+         experiments ever done.
+
+         See also:
+        see_also:
+        - authors: "E. Fosler-Lussier and J. Morris"
+          label: "CRANDEM systems: Conditional Random Field Acoustic Models for Hidden Markov Models"
+          url: "papers/fosler_icassp2008.pdf"
+          conference: "International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2008), Las Vegas, Nevada, 2008"
+        - authors: "J. Morris and E. Fosler-Lussier"
+          label: "CRANDEM: Conditional Random Fields for Word Recognition"
+          url: "http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html"
+          conference: "Proceedings of Interspeech, Brighton, UK, 2009"
+        - authors: "I. Heintz, E. Fosler-Lussier, and C. Brew"
+          label: "Discriminative Input Stream Combination for Conditional Random Field Phone Recognition"
+          url: "papers/heintz_taslp2009.pdf"
+          conference: "IEEE Transactions on Audio, Speech, and Language Processing, 18:8, pp 1533-1546, 2009"
+
+      - authors: "E. Fosler-Lussier, I. Amdal, and H.-K. J. Kuo"
+        conference: "Speech Communication issue on Pronunciation Modeling and Lexicon Adaptation, 46:2, pp. 153-170, 2005"
+        title:
+         label: "A Framework for Predicting Speech Recognition Errors"
+         url: "papers/fosler_specom2005.pdf"
+        summary: |
+         Much of the work above is devoted to methods of modeling the acoustic-phonetic variation inherent in speech, in order to build better speech recognition models. 
+         However, a slightly different way of thinking about variation is to consider the variation in patterns of errors made by a speech recognizer due to many factors 
+         (for example, errors due to inherent speech variation, errors caused by poor acoustic/lexical models, or search errors).  This paper focuses on methods to predict 
+         errors made by speech recognition systems, even when we only have a text transcript (i.e., no audio); the proposed framework is flexible enough to 
+         [allow for different prediction models](http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html) to characterize system performance.  The impact of this technology 
+         has allowed us and others to train [discriminative language models](http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html) that directly optimize system error rate 
+         (rather than data likelihood) using a large amount of textual data.
+
+         See also:
+        see_also:
+        - authors: "P. Jyothi and E. Fosler-Lussier"
+          label: "A Comparison of Audio-free Speech Recognition Error Prediction Methods"
+          url: "http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html"
+          conference: "Proceedings of Interspeech, Brighton, UK, 2009"
+        - authors: "P. Jyothi and E. Fosler-Lussier"
+          label: "Discriminative Language Modeling Using Simulated ASR Errors"
+          url: "http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html"
+          conference: "Proc. Interspeech, 2010"
+  

@@ -29,8 +29,8 @@ html {
 body {
     font-family: -apple-system, BlinkMacSystemFont, var(--font-mono), Roboto, sans-serif;
     line-height: 1.6;
-    color: #333;
-    background-color: #f8f9fa;
+    color: var(--text-inverse);
+    background-color: var(--bg-default);
 }
 
 .container {
@@ -43,7 +43,7 @@ body {
 
 
 .content {
-    background: white;
+    background: var(--bg-alt);
     border-radius: 12px;
     box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
     padding: 2rem;

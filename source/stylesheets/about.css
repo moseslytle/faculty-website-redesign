@@ -1,0 +1,39 @@
+/* Created 6/23/2025 by Moses Lytle - initial css file for the about page that supports tabbed content */
+
+/* Layout for tab buttons */
+.about-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Style for each button */
+.tab-button {
+  padding: 0.5rem 1rem;
+  background: #eee;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.tab-button:hover {
+  background: #ddd;
+}
+
+/* Hide all content sections by default */
+.section-content {
+  display: none;
+}
+
+/* Show the correct section when its radio is checked */
+#tab-bio:checked~.about-tabs~.about-sections #content-bio,
+#tab-education:checked~.about-tabs~.about-sections #content-education,
+#tab-research:checked~.about-tabs~.about-sections #content-research,
+#tab-awards:checked~.about-tabs~.about-sections #content-awards,
+#tab-editorial:checked~.about-tabs~.about-sections #content-editorial,
+#tab-appointments:checked~.about-tabs~.about-sections #content-appointments {
+  display: block;
+}

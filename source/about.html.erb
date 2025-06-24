@@ -1,0 +1,45 @@
+<!-- Created 6/23/2025 by Moses Lytle, Initial html page that contains information from Bio and Appointments section -->
+<!-- Edited 6/23/2025 by Moses Lytle, Added typewriter effect support for each section of the about page -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+    <link rel="stylesheet" href="stylesheets/about.css">
+</head>
+<body>
+    <main>
+        <h1><%= data.about.name %></h1>
+        <h2><%= data.about.title %></h2>
+        <hr>
+        <!-- Radio buttons (hidden) -->
+        <% data.about.typewriter_sections.each_with_index do |section, index| %>
+            <input type="radio" name="about-tab" id="tab-<%= section.id %>" <%= "checked" if index == 0 %> hidden>
+        <% end %>
+        <!-- Tab labels -->
+        <div class="about-tabs">
+            <% data.about.typewriter_sections.each do |section| %>
+                <label class="tab-button" for="tab-<%= section.id %>"><%= section.label %></label>
+            <% end %>
+        </div>
+        <!-- Content sections -->
+        <div class="about-sections">
+            <!-- Load each section of the about -->
+            <% data.about.typewriter_sections.each do |section| %>
+                <div class="section-content" id="content-<%= section.id %>">
+                    <!-- Display the typewriter effect for each line in the section -->
+                    <% section.lines.each_with_index do |line, index| %>
+                        <!-- Use CSS variables to control the typewriter effect so lines display one at a time-->
+                        <p
+                            class="typewriter cursor"
+                            style="--steps: <%= line.length + 8 %>; --delay: <%= index * 2 %>s; --blink-delay: <%= index * 2 + 2 %>s;"
+                        >
+                            <%= line %>
+                        </p>
+                    <% end %>
+                </div>
+            <% end %>
+        </div>
+    </main>
+</body>
+</html>

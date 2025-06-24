@@ -3,14 +3,134 @@
 # Description
 
 # Managers
+Overall Project Manager: Moses S. Lytle
 
+Meeting Manager: Joshua Zhang
 # Site Map
 
 # Meeting Reports
+##  Meeting 1 Report
+
+**Date:** June 22, 2025  
+**Duration:** ~2 Hours  
+**Location:** 18th Ave. Library, OSU campus
+
+---
+
+###  Meeting Goals
+
+- Align on overall project objectives, timeline, features, and scope
+- Declare specific responsibilities for Sprint 1 and generalized responsibilities for all sprints.
+- Define personal goals and expectations.
+- Get to know new teammate.
+- Schedule next meeting and discuss standup.
+
+---
+
+### Personal Goals
+
+- **Moses:**  
+  - Pitch ideas for the static website and hear feedback from teammates
+  - Create an actionable roadmap from beginning to completion
+  - Decide what features the team wants on the website as a whole and declare color scheme
+  - Utilize new workflow discussed earlier with team by planning sprints out for the entire proeject and utilizing deadlines. 
+
+- **Linus:**  
+  - Demonstrate example website for similar usages.
+  - Create executable features that team members can implement given the tools for this project.
+  - Pitch resources and inspiration to integrate into our design.
+
+- **Paulina:**  
+  - Learn the new team workflow.
+  - Suggest allocation of original website information into new format for the new website.
+  - Learn the overall project format and timeline. 
+
+- **Joshua:**  
+  - Give critical feedback on design ideas and propasals brought up during this meeting.
+  - Get to know new teammate.
+  - Think of ways to creatively display information on our website. 
+
+---
+
+### Discussion Summary
+
+- Everyone confirmed access to the GitHub repository and discussed the project directory structure.
+- The team reviewed the professor's original website and identified main content areas to be restructured and where to put the information.
+- Agreed to large-scale design choices and timeline of the project.
+- Each member selected their focus area for Sprint 1, and a generalized focus for the rest of the sprints.
+- Moses pithced his ideas and features that he found desirable.
+- Discussed minimum standards for interactivity/functionality Sprint 1 deliverables.
+
+---
+
+### Next Meeting
+
+**Date:** June 24, 2025  
+**Time:** 5:00 PM EST  
+**Agenda:**  
+- Iron out first sprint contributions
+- Preapre for standup code review with team over Zoom
+- Conduct an evenly participated standup between members
+- Begin outlining Sprint 2 tasks in greater detail and begin. 
 
 # Contributions
 
-# Sprint #1
+# Sprint #1 – Project Setup
+
+### Sprint Goal
+
+The goal of Sprint 1 is to complete structured data collection—such as student data, publication data, and work experience data—into YAML files for structured display using ERB, rather than hard coding into HTML files.
+
+The foundational page structure for each page will also be created. Each team member will focus on one or two sections (e.g., `index.html`, `about.html`, `research.html`, `teaching.html`, `student.html`). Header and footer templates will also be implemented.
+
+### Detailed Functionality
+
+- All content from the professor's original website is documented in structured YAML files.
+- Each major page (`index`, `about`, `research`, `teaching`, `students`) will be built using ERB templates populated from YAML.
+- Each page should support basic user interaction and navigation tools.
+- A plain-text version of content will be created for accessibility and testing.
+
+### Team Member Work Allocation
+
+- **Moses**
+  - Collect data from the About section.
+  - Create corresponding YAML and populate fields on `about.html`.
+  - Set up basic layout and functionality instructions for `about.html`.
+
+- **Linus**
+  - Collect student data into YAML files.
+  - Build `index.html` and `student.html` structures.
+  - Implement `_header.erb` and `_footer.erb` templates.
+
+- **Paulina**
+  - Gather information for publications and research pages.
+  - Create YAML files and `research.html` page.
+
+- **Joshua**
+  - Collect and organize data for teaching and courses into YAML.
+  - Implement teaching/course page.
+  - Create a plain-text HTML version for teaching and student sections.
+
+### Deliverables for Sprint 1
+
+- **Moses**
+  - Functional `about.html` page displaying YAML data.
+  - Initial functionality for user interactions.
+  - Skeleton ready for next sprint.
+
+- **Linus**
+  - Working `index.html` page with structure.
+  - YAML-formatted student data displayed dynamically.
+  - Completed `_header.erb` and `_footer.erb`.
+
+- **Joshua**
+  - YAML files for teaching and student content.
+  - Plain-text HTML page for teaching and course data.
+  - Basic display and interaction functions.
+
+- **Paulina**
+  - Functional `research.html` page using YAML data.
+  - Includes research and publications content.
 
 # Sprint #2
 

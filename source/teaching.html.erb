@@ -2,19 +2,23 @@
 title: Teaching
 ---
 <!--Created 06/24/2025 By Joshua Zhang - -->
-<div class="container">
+<% content_for :head do %>
+  <%= stylesheet_link_tag 'teaching', media: 'all' %>
+<% end %>
+
+<div class="teaching-container">
   <h2><%= data.teaching.title %></h2>
 
-  <div class="card-columns" id="classes">
+  <div class="teaching-classes" id="classes">
     <% data.teaching.courses.each do |course| %>
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title"><%= course.title %></h5>
-          <h6 class="card-subtitle"><%= course.code %></h6>
-          <div class="text-muted">
+      <div class="teaching-card">
+        <div class="teaching-card-body">
+          <h5 class="teaching-card-title"><%= course.title %></h5>
+          <h6 class="teaching-card-subtitle"><%= course.code %></h6>
+          <div class="teaching-card-text-muted">
             Last taught: <%= course.last_taught %>
           </div>
-          <a href="<%= course.syllabus %>" class="card-link">
+          <a href="<%= course.syllabus %>" class="teaching-card-link">
             Syllabus
           </a>
         </div>
@@ -24,27 +28,29 @@ title: Teaching
 
   <h2>Resources from my classes</h2>
 
-  <div class="card-columns" id="teachingresources">
+  <div class="teaching-resources" id="teachingresources">
     <% data.teaching.teaching_resources.each do |resource| %>
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title"><%= resource.title %></h5>
-          <h6 class="card-subtitle">
-            <%= resource.subtitle %>
-          </h6>
-          <div class="text-muted"><%= resource.course %></div>
+      <div class="teaching-card">
+        <div class="teaching-card-body">
+          <h5 class="teaching-card-title"><%= resource.title %></h5>
+          <h6 class="teaching-card-subtitle"><%= resource.subtitle %></h6>
+          <div class="teaching-card-text-muted"><%= resource.course %></div>
 
           <% if resource.image %>
-            <div class="mt-2">
-              <%= image_tag resource.image, alt: "#{resource.title} screenshot", class: "card-img" %>
-            </div>
+            <%= image_tag resource.image, alt: "#{resource.title} screenshot", class: "teaching-card-img" %>
+          <% end %>
+
+          <% if resource.video %>
+            <video controls class="teaching-card-video">
+              <source src="<%= asset_path(resource.video) %>" type="video/mp4">
+            </video>
           <% end %>
 
           <% if resource.description %>
-            <p class="mt-2"><%= resource.description %></p>
+            <p class="teaching-card-text-muted"><%= resource.description %></p>
           <% end %>
 
-          <a href="<%= resource.link %>" class="card-link">
+          <a href="<%= resource.link %>" class="teaching-card-link">
             Link
           </a>
         </div>

@@ -1,0 +1,357 @@
+# Created 06/24/2025 By Linus Xiong - collect all the student information
+current_students:
+  - name: Erika Goetz
+    department: CSE
+    links:
+      linkedin: https://www.linkedin.com/in/erikagoetz/
+
+  - name: Amad Hussain
+    department: CSE
+    links:
+      linkedin: https://www.linkedin.com/in/syed-amad-hussain-b94008b7/
+
+  - name: Jaylen Jones
+    department: CSE
+    co_advisor: Huan Sun
+    links:
+      linkedin: https://www.linkedin.com/in/jaylen--jones/
+
+  - name: Kevin Krahn
+    department: CSE
+
+  - name: Hansol Lee
+    department: CSE
+    links:
+      linkedin: https://www.linkedin.com/in/sol5004/
+
+  - name: David Palzer
+    department: CSE
+    links:
+      linkedin: https://www.linkedin.com/in/david-palzer-04397662/
+
+phd_graduates:
+  - name: Ahmad Aljanaideh
+    department: CSE
+    graduation_date: December 2021
+    co_advisor: Marie Catherine de Marneffe
+    current_position: Assistant Professor, Bentley University
+    links:
+      linkedin: https://www.linkedin.com/in/ahmad-aljanaideh-60a714126/
+      google_scholar: https://scholar.google.com/citations?user=puwSemMAAAAJ&hl=en&oi=ao
+
+  - name: Deblin Bagchi
+    department: CSE
+    graduation_date: December 2019
+    current_position: Speech Scientist, Solventum
+    links:
+      linkedin: https://www.linkedin.com/in/deblin-bagchi-abbb5124/
+      google_scholar: https://scholar.google.com/citations?user=LAIkmDUAAAAJ&hl=en&oi=ao
+
+  - name: Shuaichen Chang
+    department: CSE
+    graduation_date: August 2023
+    current_position: Applied Scientist, Amazon AWS AI
+    links:
+      linkedin: https://www.linkedin.com/in/shuaichen-chang-28b90790/
+      google_scholar: https://scholar.google.com/citations?user=enrSEP4AAAAJ&hl=en&oi=ao
+
+  - name: Manirupa Das
+    department: CSE
+    graduation_date: October 2019
+    co_advisor: Rajiv Ramnath
+    current_position: Senior Data Scientist, Home Depot
+    links:
+      linkedin: https://www.linkedin.com/in/manirupa-das-21a3301/
+      google_scholar: https://scholar.google.com/citations?user=xeGA6i4AAAAJ&hl=en&oi=ao
+
+  - name: William Hartmann
+    department: CSE
+    graduation_date: June 2012
+    current_position: Senior Scientist, Raytheon BBN Technologies
+    links:
+      linkedin: https://www.linkedin.com/in/william-hartmann-87302696
+      google_scholar: https://scholar.google.com/citations?hl=en&user=CH32p6AAAAAJ
+
+  - name: Yanzhang (Ryan) He
+    department: CSE
+    graduation_date: May 2015
+    current_position: Senior Staff Software Engineer, Google
+    links:
+      linkedin: https://www.linkedin.com/in/yanzhang-he-1072a211
+      google_scholar: https://scholar.google.com/citations?hl=en&user=2JH-fJYAAAAJ
+
+  - name: Ilana Heintz
+    department: Linguistics
+    graduation_date: June 2010
+    co_advisor: Chris Brew
+    current_position: Strategist, Synoptic Engineering
+    links:
+      linkedin: https://www.linkedin.com/in/ilana-heintz-50a32b2/
+
+  - name: Preethi Jyothi
+    department: CSE
+    graduation_date: August 2013
+    current_position: Associate Professor, IIT Bombay
+    links:
+      website: https://www.cse.iitb.ac.in/~pjyothi/
+      google_scholar: https://scholar.google.com/citations?user=QN_uhu8AAAAJ&hl=en&oi=ao
+
+  - name: Joo Kyung Kim
+    department: CSE
+    graduation_date: August 2017
+    current_position: Senior Applied Scientist, Amazon AGI
+    links:
+      website: https://supakjk.github.io/
+      google_scholar: https://scholar.google.com/citations?hl=en&user=SeRGQv4AAAAJ
+
+  - name: Chaitanya Kulkarni
+    department: CSE
+    graduation_date: December 2021
+    primary_advisor: Raghu Machiraju
+    role: Co-advisor
+    current_position: AI ML Scientist, PayPal
+    links:
+      linkedin: https://www.linkedin.com/in/chaitanya2334/
+      google_scholar: https://scholar.google.com/citations?user=T6mf1-oAAAAJ&hl=en&oi=ao
+
+  - name: Yi Ma
+    department: CSE
+    graduation_date: August 2015
+    current_position: Software Engineer, Apple
+    links:
+      linkedin: https://www.linkedin.com/in/apmhbnms/
+      google_scholar: https://scholar.google.com/citations?hl=en&user=OFl1NkcAAAAJ
+
+  - name: Jeremy Morris
+    department: CSE
+    graduation_date: June 2010
+    current_position: Assistant Professor of Practice, Ohio State
+    links:
+      website: http://www.cse.ohio-state.edu/~morrijer
+
+  - name: Denis Newman-Griffis
+    department: CSE
+    graduation_date: May 2020
+    current_position: Senior Lecturer and Theme Lead in AI for Health (Associate Professor), University of Sheffield
+    links:
+      linkedin: https://www.linkedin.com/in/drgriffis/
+      google_scholar: https://scholar.google.com/citations?hl=en&user=Ymkp0TYAAAAJ
+
+  - name: Peter Plantinga
+    department: CSE
+    graduation_date: May 2021
+    current_position: Postdoctoral Researcher with McGill, Concordia, and Mila
+    links:
+      linkedin: https://www.linkedin.com/in/plantinga-peter/
+      google_scholar: https://scholar.google.com/citations?user=aBK72zwAAAAJ&hl=en&oi=ao
+
+  - name: Rohit Prabhavalkar
+    department: CSE
+    graduation_date: August 2013
+    current_position: Senior Staff Research Scientist, Google
+    links:
+      linkedin: https://www.linkedin.com/in/rohitprabhavalkar/
+      google_scholar: https://scholar.google.com/citations?hl=en&user=JgltxisAAAAJ
+
+  - name: Preethi Raghavan
+    department: CSE
+    graduation_date: April 2014
+    co_advisor: Albert Lai
+    current_position: Vice President, NLP and Machine Learning, Fidelity Investments
+    links:
+      linkedin: https://www.linkedin.com/in/preethi-raghavan-26669a2
+      google_scholar: https://scholar.google.com/citations?hl=en&user=oPolPeMAAAAJ
+
+  - name: Anton Rytting
+    department: Linguistics
+    graduation_date: December 2006
+    co_advisor: Chris Brew
+    current_position: Associate Research Scientist, Applied Research Lab for Intelligence & Security, U. Maryland
+    links:
+      website: https://www.cs.umd.edu/people/crytting
+      google_scholar: https://scholar.google.com/citations?hl=en&user=iBiZjx0AAAAJ
+
+  - name: Prashant Serai
+    department: CSE
+    graduation_date: May 2020
+    current_position: Staff Research Scientist, Sanas
+    links:
+      linkedin: https://www.linkedin.com/in/prashant-serai-28391618/
+      google_scholar: https://scholar.google.com/citations?user=ORJJGWoAAAAJ&hl=en&oi=ao
+
+  - name: Chaitanya Shivade
+    department: CSE
+    graduation_date: May 2016
+    co_advisor: Albert Lai
+    current_position: Senior Applied Scientist, Amazon
+    links:
+      linkedin: https://www.linkedin.com/in/cshivade/
+      google_scholar: https://scholar.google.com/citations?user=7H0YYPIAAAAJ&hl=en&oi=ao
+
+  - name: Vishal Sunder
+    department: CSE
+    graduation_date: February 2025
+    current_position: IBM
+    links:
+      linkedin: https://www.linkedin.com/in/vishal-sunder-11a2a4193/
+
+  - name: Adam Stiff
+    department: CSE
+    graduation_date: May 2020
+    current_position: Principal Scientist, Cognitive Systems Engineering, DCS Corp
+    links:
+      linkedin: https://www.linkedin.com/in/adam-stiff-6a134646/
+
+  - name: Tim Weale
+    department: CSE
+    graduation_date: August 2010
+    co_advisor: Chris Brew
+    current_position: Technical Manager, Department of Defense
+    links:
+      linkedin: https://www.linkedin.com/in/timothyweale/
+
+  - name: Sirui Xu
+    department: CSE
+    graduation_date: August 2018
+    current_position: Senior Research Scientist II, PAII Research Lab
+    links:
+      linkedin: https://www.linkedin.com/in/sirui-xu-91a02622/
+
+postdocs:
+  - name: Andrew Plummer
+    department: CSE/Linguistics
+    current_position: Data Scientist, Northrup Grumman
+    links:
+      linkedin: https://www.linkedin.com/in/arplummer/
+      google_scholar: https://scholar.google.com/citations?hl=en&user=yzfZw-sAAAAJ&view_op=list_works
+
+ms_bs_graduates:
+  - name: Pulkit Arya
+    degree: CSE MS
+    graduation_date: May 2023
+    co_advisor: Mike White
+    current_position: JPMorgan Chase
+    links:
+      linkedin: https://www.linkedin.com/in/pulkit-arya-037/
+
+  - name: Adriane Boyd
+    degree: CSE MS
+    graduation_date: June 2008
+    note: completed Linguistics Ph.D. December 2011 on a different topic
+    links:
+      website: http://www.sfs.uni-tuebingen.de/~adriane/
+
+  - name: Meghan Day
+    degree: CSE MS
+    graduation_date: May 2017
+    current_position: Google
+    links:
+      linkedin: https://www.linkedin.com/in/meghan-day/
+
+  - name: Akshay Deshpande
+    degree: CSE MS
+    graduation_date: August 2013
+    current_position: Soothsayer Analytics
+    links:
+      linkedin: https://www.linkedin.com/in/akshaydesh
+
+  - name: Smriti Dua
+    degree: CSE MS
+    graduation_date: May 2015
+    current_position: Cisco
+    links:
+      linkedin: https://www.linkedin.com/in/smrite-dua
+
+  - name: Beulah Karrolla
+    degree: CSE
+    graduation_date: May 2024
+    current_position: Amazon
+    links:
+      linkedin: https://www.linkedin.com/in/beulah-karrolla/
+
+  - name: Jialin Li
+    degree: CSE MS
+    graduation_date: May 2021
+    note: completed Geography Ph.D., Advisor Ningchuan Xiao
+    current_position: Epsilon
+    links:
+      linkedin: https://www.linkedin.com/in/jialin-li-908058181/
+
+  - name: Jacob Mainzer
+    degree: CSE MS
+    graduation_date: December 2011
+    links:
+      linkedin: https://www.linkedin.com/in/jacob-mainzer-4057a940
+
+  - name: Prateeti Mohapatra
+    degree: CSE MS
+    graduation_date: March 2009
+    current_position: IBM Research Lab
+    links:
+      linkedin: http://www.linkedin.com/pub/prateeti-mohapatra/1a/b80/29
+
+  - name: Monica Rajamanohar
+    degree: ECE MS
+    graduation_date: August 2005
+    current_position: Heiler Software
+    links:
+      linkedin: http://www.linkedin.com/pub/monica-rajamanohar/6/a0/95b
+
+  - name: Tony Ramierez
+    degree: CSE MS
+    graduation_date: May 2024
+    links:
+      linkedin: https://www.linkedin.com/in/tony-p-ramirez/
+
+  - name: Louis (Yuanlong) Shao
+    degree: CSE MS
+    graduation_date: May 2014
+    current_position: Two Sigma
+    links:
+      linkedin: https://www.linkedin.com/in/louis-yuanlong-shao-35179b15/
+
+  - name: Darla Shockley
+    degree: CSE MS
+    graduation_date: March 2010
+    current_position: Fly.io
+    links:
+      linkedin: https://www.linkedin.com/in/darlashockley
+
+  - name: Ritu Singh
+    degree: CSE MS
+    graduation_date: August 2012
+    current_position: JPMorgan Chase
+    links:
+      linkedin: https://www.linkedin.com/in/singh27
+
+  - name: Qi Song
+    degree: CSE MS
+    graduation_date: May 2020
+    current_position: Ph.D. Student, Institute of Software, Chinese Academy of Science
+    links:
+      linkedin: https://www.linkedin.com/in/qi-song-8197421a1/
+
+  - name: Bharat Suri
+    degree: CSE MS
+    graduation_date: May 2021
+    current_position: Salesforce
+    links:
+      linkedin: https://www.linkedin.com/in/bsuri/
+
+  - name: Yu Wang
+    degree: CSE MS
+    graduation_date: March 2007
+
+  - name: Lavanya Venkatasubramaniam
+    degree: CSE MS
+    graduation_date: December 2022
+    current_position: Microsoft
+    links:
+      linkedin: https://www.linkedin.com/in/lavanya-vvs/
+
+  - name: Annatala Wolf
+    degree: CSE BS honors
+    graduation_date: 2006
+    current_position: Ohio State CSE Lecturer
+    links:
+      website: http://www.cse.ohio-state.edu/~wolfann

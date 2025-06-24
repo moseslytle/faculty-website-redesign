@@ -9,7 +9,7 @@
 /* Created on 6/24/2025 by Moses Lytle - Initial button component with animations for theme */
 .btn {
     background: var(--primary);
-    color: var(--blue-contrast);
+    color: var(--surface-default);
     border: none;
     border-radius: 12px;
     padding: 0.75rem 1.5rem;

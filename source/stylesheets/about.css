@@ -1,4 +1,5 @@
 /* Created 6/23/2025 by Moses Lytle - initial css file for the about page that supports tabbed content */
+/* Edited 6/23/2025 by Moses Lytle - added basic typewriter effect for the about section */
 
 /* Layout for tab buttons */
 .about-tabs {
@@ -36,4 +37,53 @@
 #tab-editorial:checked~.about-tabs~.about-sections #content-editorial,
 #tab-appointments:checked~.about-tabs~.about-sections #content-appointments {
   display: block;
+}
+
+/* Typewriter effect for the about section */
+.typewriter {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 0;
+  max-width: fit-content;
+  border-right: 2px solid transparent;
+  animation: typing 2s steps(var(--steps)) forwards;
+  animation-delay: var(--delay);
+}
+
+.cursor {
+  animation:
+    typing 2s steps(var(--steps)) forwards,
+    blink-cursor 0.75s step-end infinite,
+    hide-cursor 0s forwards;
+  animation-delay: var(--delay), var(--delay), var(--blink-delay);
+  animation-fill-mode: forwards;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%
+  }
+}
+
+@keyframes blink-cursor {
+
+  0%,
+  100% {
+    border-right-color: transparent;
+  }
+
+  50% {
+    border-right-color: black;
+  }
+}
+
+@keyframes hide-cursor {
+  to {
+    border-right-color: transparent;
+  }
 }

@@ -22,6 +22,7 @@ main_research:
     - label: "my lab"
       url: "http://www.cse.ohio-state.edu/slate"
 
+    sub_sections:
     - id: "join-lab"
       label: "Joining the lab"
       content: |
@@ -181,7 +182,7 @@ main_research:
          One line of research that we have followed is to use some of the discriminative techniques that we have developed in speech 
          recognition in concert with speech separation techniques inspired by (and often in collaboration with) my colleague DeLiang Wang. 
          The paper highlighted here was an outgrowth of this work, in which my student Billy Hartmann and I asked whether it was possible to use 
-         speech separation directly on noisy speech data to mask out noise without any reconstruction of the masked componenets in ASR.  Previously 
+         speech separation directly on noisy speech data to mask out noise without any reconstruction of the masked components in ASR.  Previously 
          it was assumed that zero-energy "holes" would cause problems in spectrally-masked speech that was not reconstructed or where the missing 
          components were not marginalized in the probability estimation.  The baseline for these latter techniques was usually just the recognition on 
          the non-modified (noisy) speech.  In this paper we show that one can use masked speech data directly in recognition, and argue that this 

@@ -1,0 +1,26 @@
+/* Created 06/23/2025 By Linus Xiong - add some css code for basic index pages */
+.round-circle {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+}
+
+.prefix {
+    color: #666;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.text-group {
+    text-align: left;
+    /* Keep centered, but align internal text to the left. */
+    display: inline-block;
+}
+
+h1 {
+    margin: 0;
+    font-family: var(--font-mono), sans-serif;
+}

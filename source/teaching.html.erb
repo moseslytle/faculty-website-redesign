@@ -1,14 +1,13 @@
 ---
 title: Teaching
 ---
-<!--Created 06/24/2025 By Joshua Zhang - -->
-<% content_for :head do %>
-  <%= stylesheet_link_tag 'teaching', media: 'all' %>
-<% end %>
+<!--Created 06/24/2025 By Joshua Zhang -->
+<!-- This page display teaching courses and outcomes as cards-->
 
 <div class="teaching-container">
   <h2><%= data.teaching.title %></h2>
 
+  <!-- List for all the courses taught -->
   <div class="teaching-classes" id="classes">
     <% data.teaching.courses.each do |course| %>
       <div class="teaching-card">
@@ -18,6 +17,7 @@ title: Teaching
           <div class="teaching-card-text-muted">
             Last taught: <%= course.last_taught %>
           </div>
+          <!-- a if check here - -->
           <a href="<%= course.syllabus %>" class="teaching-card-link">
             Syllabus
           </a>
@@ -28,11 +28,13 @@ title: Teaching
 
   <h2>Resources from my classes</h2>
 
+  <!-- List for all the related resources -->
   <div class="teaching-resources" id="teachingresources">
     <% data.teaching.teaching_resources.each do |resource| %>
       <div class="teaching-card">
         <div class="teaching-card-body">
           <h5 class="teaching-card-title"><%= resource.title %></h5>
+          <!-- use div here - -->
           <h6 class="teaching-card-subtitle"><%= resource.subtitle %></h6>
           <div class="teaching-card-text-muted"><%= resource.course %></div>
 

@@ -1,11 +1,14 @@
 ---
 title: Teaching
 ---
-<!--Created 06/24/2025 By Joshua Zhang - -->
-<div class="container">
+<!--Created 06/24/2025 By Joshua Zhang -->
+<!-- This page display teaching courses and outcomes as cards-->
+
+<div class="teaching-container">
   <h2><%= data.teaching.title %></h2>
 
-  <div class="card-columns" id="classes">
+  <!-- List for all the courses taught -->
+  <div class="teaching-classes" id="classes">
     <% data.teaching.courses.each do |course| %>
       <div class="card">
         <div class="card-body">
@@ -14,9 +17,11 @@ title: Teaching
           <div class="text-muted">
             Last taught: <%= course.last_taught %>
           </div>
-          <a href="<%= course.syllabus %>" class="card-link">
-            Syllabus
-          </a>
+          <% if course.syllabus.present? %>
+            <a href="<%= course.syllabus %>" class="teaching-card-link">
+              Syllabus
+            </a>
+          <% end %>
         </div>
       </div>
     <% end %>
@@ -24,15 +29,15 @@ title: Teaching
 
   <h2>Resources from my classes</h2>
 
-  <div class="card-columns" id="teachingresources">
+  <!-- List for all the related resources -->
+  <div class="teaching-resources" id="teachingresources">
     <% data.teaching.teaching_resources.each do |resource| %>
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title"><%= resource.title %></h5>
-          <h6 class="card-subtitle">
-            <%= resource.subtitle %>
-          </h6>
-          <div class="text-muted"><%= resource.course %></div>
+      <div class="teaching-card">
+        <div class="teaching-card-body">
+          <h5 class="teaching-card-title"><%= resource.title %></h5>
+          <!-- use div here - -->
+          <h6 class="teaching-card-subtitle"><%= resource.subtitle %></h6>
+          <div class="teaching-card-text-muted"><%= resource.course %></div>
 
           <% if resource.image %>
             <div class="mt-2">

@@ -1,5 +1,6 @@
 /* Created 6/23/2025 by Moses Lytle - initial css file for the about page that supports tabbed content */
 /* Edited 6/23/2025 by Moses Lytle - added basic typewriter effect for the about section */
+/* Edited 6/24/2025 by Moses Lytle - added comment */
 
 /* Layout for tab buttons */
 .about-tabs {
@@ -51,6 +52,7 @@
   animation-delay: var(--delay);
 }
 
+/* Cursor effect */
 .cursor {
   animation:
     typing 2s steps(var(--steps)) forwards,

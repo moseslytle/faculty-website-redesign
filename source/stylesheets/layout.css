@@ -1,4 +1,5 @@
 /* Created 06/23/2025 By Linus Xiong - add some share css */
+/* Edited 06/24/2025 By Moses Lytle - moved color pallette to this file and relocated to :root */
 
 /* maple-mono-latin-400-normal */
 @font-face {
@@ -7,6 +8,13 @@
     font-display: swap;
     font-weight: 400;
     src: url(https://cdn.jsdelivr.net/fontsource/fonts/maple-mono@latest/latin-400-normal.woff2) format('woff2'), url(https://cdn.jsdelivr.net/fontsource/fonts/maple-mono@latest/latin-400-normal.woff) format('woff');
+
+}
+
+:root {
+    --font-primary: 'Roboto', sans-serif;
+    --font-mono: 'Maple Mono', monospace;
+    --font-heading: 'Roboto', serif;
 
     /* Backgrounds */
     --bg-default: #fcfcfd;
@@ -45,12 +53,7 @@
     --text-primary: #1d2e5c;
     --text-secondary: #62636c;
     --text-inverse: #1e1f24;
-}
 
-:root {
-    --font-primary: 'Roboto', sans-serif;
-    --font-mono: 'Maple Mono', monospace;
-    --font-heading: 'Roboto', serif;
 }
 
 * {

@@ -34,7 +34,8 @@
   border: 1px solid #ccc;
   border-radius: 0 4px 4px 4px;
   padding: 20px;
-  margin-top: -1px;
+  margin-top: 16px;
+  line-height: 2.0;
 }
 
 /* Section of selected tab is displayed */
@@ -42,4 +43,18 @@
 #tab-papers:checked ~ section #selected-papers,
 #tab-pubs:checked ~ #all-publications {
   display: block;
+}
+
+/* Add spacing for bulleted lists. */
+.content-section ul li {
+  margin-bottom: 16px;
+}
+
+/* Add spacing between parent and child section. */
+#intro-join > h3 {
+  margin-top: 32px;
+}
+
+#intro-join > h3 + p {
+  margin-top: 16px;
 }

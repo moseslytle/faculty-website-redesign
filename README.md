@@ -14,6 +14,7 @@ Meeting Manager: Joshua Zhang
 **Date:** June 22, 2025  
 **Duration:** ~2 Hours  
 **Location:** 18th Ave. Library, OSU campus
+**Attendance:** All present
 
 ---
 
@@ -131,6 +132,70 @@ The foundational page structure for each page will also be created. Each team me
 - **Paulina**
   - Functional `research.html` page using YAML data.
   - Includes research and publications content.
+
+## Meeting 2 Report: Pre Standup and Stand Up
+
+**Date:** June 24, 2025  
+**Duration:** ~1 Hour  
+**Location:** Zoom  
+**Attendance:** All present
+
+---
+
+### Meeting Goals
+
+- Finalize a consistent visual theme and style direction for the entire website  
+- Review each team member’s initial HTML page and identify areas of improvement  
+- Define our design system  
+- Assign CSS and component responsibilities for upcoming sprints  
+- Discuss how to structure and integrate reusable components  
+
+---
+
+### Personal Goals
+
+- **Moses:**  
+  - Propose a cohesive minimalist design with frosted-glass UI elements  
+  - Clarify questions regarding certain HTML and ERB interactions as well as file structure  
+  - Pitch outline of possible ways to go about implementing the theme as a team  
+  - Think of components necessary for all pages and components that are specific to each page  
+
+- **Linus:**  
+  - Introduce to teammates and request them to review all my HTML, ERB, and CSS code  
+  - Think about how we can implement our CSS library and what features need to be included in it  
+  - Review all teammates' code and provide suggestions  
+
+- **Paulina:**  
+  - Request feedback on the design of the page I worked on  
+  - Think of how all sites will connect in terms of design and linking  
+  - Discuss header and footer design  
+
+- **Joshua:**  
+  - Discuss the overall HTML style  
+  - Fix bugs, get import consistency  
+  - Make the file, comment, CSS, style consistent with teammates  
+
+---
+
+### Discussion Summary
+
+- Each member showcased their HTML progress and explained which content areas they converted from the original site  
+- The team agreed to pursue a clean, modern aesthetic inspired by corporate websites like Apple or academic labs  
+- Everyone agreed to refactor their current pages to use shared styles and prepare for a central stylesheet  
+
+---
+
+### Next Meeting
+
+**Date:** June 26, 2025  
+**Time:** 6:00 PM EST  
+**Agenda:**  
+- Share early results of updated components and unified styles  
+- Begin integrating reusable layouts and partials  
+- Ensure YAML content is structured consistently  
+- Prepare for standup report and mid-sprint status update  
+
+
 
 # Sprint #2
 

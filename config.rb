@@ -41,7 +41,9 @@ activate :directory_indexes
 #   end
 # end
 
-helpers BibtexHelper
+helpers do
+  include BibtexHelper
+end
 
 # Build-specific configuration
 # https://middlemanapp.com/advanced/configuration/#environment-specific-settings

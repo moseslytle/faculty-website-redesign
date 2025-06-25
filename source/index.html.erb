@@ -2,11 +2,12 @@
 title: Eric Fosler-Lussier
 ---
 <!--Created 06/23/2025 By Linus Xiong - -->
+<!--Edited 06/24/2025 By Linus Xiong - change some class name be more specific, add some ruby sage navigation-->
 <div class="container">
   <div class="content center">
-    <img class="round-circle" src="<%= data.index.image %>" alt="professor's avatar">
-    <div class="text-group">
-      <p class="prefix">
+    <img class="avatar-round" src="<%= data.index.image %>" alt="professor's avatar">
+    <div class="index-text-group">
+      <p class="index-prefix">
         <% if data.index.positions %>
           <%= data.index.positions.map(&:title).join(' & ') %>
         <% end %>
@@ -14,14 +15,14 @@ title: Eric Fosler-Lussier
       <h1><%= data.index.name %></h1>
     </div>
     
-    <div class="contact-list">
+    <div class="index-contact-list">
       <% if data.index.contact %>
         <% data.index.contact.each do |key, way| %>
-          <div class="contact-item">
-            <i class="<%= way.icon %>"></i>
-            <div class="contact-content">
-              <div class="contact-label"><%= key.capitalize %>:</div>
-              <div class="contact-value"><%= way.text %></div>
+          <div class="index-contact-item">
+            <i class="<%= way&.icon %>"></i>
+            <div class="index-contact-content">
+              <p class="index-contact-label"><%= key&.capitalize %>:</p>
+              <p class="index-contact-value"><%= way&.text %></p>
             </div>
           </div>
         <% end %>
@@ -31,8 +32,8 @@ title: Eric Fosler-Lussier
     <div class="index-button-group">
       <% if data.index.links %>
         <% data.index.links.each do |key, link| %>
-          <a href="<%= link.link %>" hover-text="<%= link.text %>" target="_blank">
-            <i class="<%= link.icon %>"></i>
+          <a href="<%= link&.link %>" hover-text="<%= link&.text %>" target="_blank">
+            <i class="<%= link&.icon %>"></i>
           </a>
         <% end %>
       <% end %>

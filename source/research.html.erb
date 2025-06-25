@@ -1,98 +1,135 @@
-<!-- Created 06/24/2025 by Paulina Salazar, base HTML page that displays research and publications. -->
+<!-- Created 06/24/2025 by Paulina Salazar, base HTML page that displays research and publications -->
 
-<% main_research = data.research %> 
+<!-- Imported CSS file -->
+<link rel="stylesheet" href="stylesheets/research.css" />
 
-<section id="<%= main_research.id %>">
-  <% main_research.research_sections.each do |section| %>
-    <% if section.id == "intro" %>
-      <h2><%= section.label %></h2>
-      <p><%= section.content %></p>
+<div class="tabs-container">
 
-      <% if section.links %>
+  <!-- Radio buttons used as tab selectors -->
+  <input type="radio" name="tabs" id="tab-intro" checked>
+  <label for="tab-intro">Intro &amp; Joining Lab</label>
+
+  <input type="radio" name="tabs" id="tab-papers">
+  <label for="tab-papers">Selected Papers (with commentary)</label>
+
+  <input type="radio" name="tabs" id="tab-pubs">
+  <label for="tab-pubs">All Publications</label>
+
+  <!-- Load research.yml -->
+  <% main_research = data.research %>
+
+  <section id="main-research">
+
+    <% main_research.research_sections.each do |section| %>
+
+      <!-- Introduction & Joining Lab information -->
+      <% if section.id == "intro" %>
+        <div class="content-section" id="intro-join">
+          <h2><%= section.label %></h2>
+          <p><%= section.content.html_safe %></p>
+
+          <% if section.links %>
+            <ul>
+              <% section.links.each do |link| %>
+                <li><a href="<%= link.url %>"><%= link.label %></a></li>
+              <% end %>
+            </ul>
+          <% end %>
+
+          <% if section.sub_sections %>
+            <% section.sub_sections.each do |sub| %>
+              <h3><%= sub.label %></h3>
+              <p><%= sub.content.html_safe %></p>
+
+              <% if sub.links %>
+                <ul>
+                  <% sub.links.each do |link| %>
+                  <li>
+                    <% url = link.url || link.href %>
+                    <% if url %>
+                     <a href="<%= url %>" <%= 'data-toggle="' + link.data_toggle + '"' if link.data_toggle %>><%= link.label %></a>
+                    <% else %>
+                     <%= link.label %>
+                    <% end %>
+                </li>
+              <% end %>
+                </ul>
+              <% end %>
+            <% end %>
+          <% end %>
+        </div>
+      <% end %>
+
+      <!-- Selected Papers information -->
+      <% if section.id == "papers" && section.papers %>
+        <div class="content-section" id="selected-papers">
+          <h2><%= section.label %></h2>
+
+          <ul class="papers-list">
+            <% section.papers.each do |paper| %>
+              <li>
+                <article>
+                  <h3>
+                    <% if paper.title.url && !paper.title.url.empty? %>
+                      <a href="<%= paper.title.url %>"><%= paper.title.label %></a>
+                    <% else %>
+                      <%= paper.title.label %>
+                    <% end %>
+                  </h3>
+                  <p><strong>Authors:</strong> <%= paper.authors %></p>
+                  <p><strong>Conference:</strong> <%= paper.conference %></p>
+                  <p><%= paper.summary.html_safe %></p>
+
+                  <% if paper.see_also.present? %>
+                    <p><strong>See also:</strong></p>
+                    <ul class="see-also-list">
+                      <% paper.see_also.each do |ref| %>
+                        <li>
+                          <%= ref.authors %> — 
+                          <% if ref.url && !ref.url.empty? %>
+                            <a href="<%= ref.url %>"><%= ref.label %></a>
+                          <% else %>
+                            <%= ref.label %>
+                          <% end %> (<%= ref.conference %>)
+                        </li>
+                      <% end %>
+                    </ul>
+                  <% end %>
+                </article>
+              </li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
+
+    <% end %>
+  </section>
+
+  <!-- All Publications information -->
+  <div class="content-section" id="all-publications">
+    <h2>All Publications</h2>
+
+    <% grouped = bibtex_entries_grouped %>
+    <% if grouped.empty? %>
+      <p>No publications found.</p>
+    <% else %>
+      <% grouped.each do |year, entries| %>
+        <h3><%= year %></h3>
         <ul>
-          <% section.links.each do |link| %>
-            <li><a href="<%= link.url %>"><%= link.label %></a></li>
+          <% entries.each do |entry| %>
+            <li>
+              <%= entry[:author] %> — 
+              <strong><%= entry[:title] %></strong>,
+              <%= entry[:journal] || entry[:booktitle] || entry[:publisher] %>,
+              <%= entry[:year] %>.
+              <% if entry[:url] && !entry[:url].empty? %>
+                <a href="<%= entry[:url] %>">[bib]</a>
+              <% end %>
+            </li>
           <% end %>
         </ul>
       <% end %>
     <% end %>
+  </div>
 
-    <% if section.sub_sections %>
-      <% section.sub_sections.each do |sub| %>
-        <h2><%= sub.label %></h2>
-        <p><%= sub.content %></p>
-
-        <% if sub.links %>
-          <ul>
-            <% sub.links.each do |link| %>
-              <li>
-                <% if link.url %>
-                  <a href="<%= link.url %>"><%= link.label %></a>
-                <% elsif link.href %>
-                  <a href="<%= link.href %>" data-toggle="<%= link.data_toggle %>"><%= link.label %></a>
-                <% end %>
-              </li>
-            <% end %>
-          </ul>
-        <% end %>
-      <% end %>
-    <% end %>
-
-    <% if section.id == "papers" && section.papers %>
-      <h2><%= section.label %></h2>
-      <% section.papers.each do |paper| %>
-        <article>
-          <h3>
-            <% if paper.title.url && !paper.title.url.empty? %>
-              <a href="<%= paper.title.url %>"><%= paper.title.label %></a>
-            <% else %>
-              <%= paper.title.label %>
-            <% end %>
-          </h3>
-          <p><strong>Authors:</strong> <%= paper.authors %></p>
-          <p><strong>Conference:</strong> <%= paper.conference %></p>
-          <p><%= paper.summary %></p>
-
-          <% if paper.see_also %>
-            <p><strong>See also:</strong></p>
-            <ul>
-              <% paper.see_also.each do |ref| %>
-                <li>
-                  <%= ref.authors %> — 
-                  <% if ref.url && !ref.url.empty? %>
-                    <a href="<%= ref.url %>"><%= ref.label %></a>
-                  <% else %>
-                    <%= ref.label %>
-                  <% end %> (<%= ref.conference %>)
-                </li>
-              <% end %>
-            </ul>
-          <% end %>
-        </article>
-      <% end %>
-    <% end %>
-
-  <% end %>
-</section>
-
-<hr>
-
-<section id="all-publications">
-  <h2>All Publications</h2>
-  <% bibtex_entries_grouped.each do |year, entries| %>
-    <h3><%= year %></h3>
-    <ul>
-      <% entries.each do |entry| %>
-        <li>
-          <%= entry.author %> — 
-          <strong><%= entry[:title] %></strong>,
-          <%= entry[:journal] || entry[:booktitle] || entry[:publisher] %>,
-          <%= entry[:year] %>.
-          <% if entry[:url] %>
-            <a href="<%= entry[:url] %>">[link]</a>
-          <% end %>
-        </li>
-      <% end %>
-    </ul>
-  <% end %>
-</section>
+</div>

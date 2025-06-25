@@ -1,5 +1,6 @@
 /* Created 06/23/2025 By Linus Xiong - add some css code for basic index pages */
-.round-circle {
+/* Edited 06/24/2025 By Linus Xiong - change some class name be more specific */
+.avatar-round {
     border-radius: 50%;
     width: 100%;
     max-width: 200px;
@@ -8,19 +9,20 @@
     margin-bottom: 1.5rem;
 }
 
-.prefix {
-    color: #666;
-    font-size: 16px;
-    font-weight: normal;
-}
 
-.text-group {
+.index-text-group {
     text-align: left;
     /* Keep centered, but align internal text to the left. */
     display: inline-block;
 }
 
-h1 {
+.index-text-group .index-prefix {
+    color: var(--text-secondary);
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.index-text-group h1 {
     margin: 0;
     font-family: var(--font-mono), sans-serif;
 }
@@ -41,7 +43,8 @@ h1 {
     text-decoration: none;
     flex-shrink: 0;
     box-sizing: border-box;
-    color: #333;
+    /* change the color to var */
+    color: var(--text-inverse);
     font-size: 24px;
     place-items: center;
     transition: all 0.3s ease;
@@ -74,41 +77,41 @@ h1 {
     transition: 200ms cubic-bezier(0.84,-0.57, 0.58, 1);
 }
 
-.contact-list {
+.index-contact-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px 70px;
     max-width: 800px;
 }
 
-.contact-item {
+.index-contact-item {
     font-family: var(--font-primary), sans-serif;
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.contact-item i {
+.index-contact-item i {
     color: var(--text-primary);
     font-size: 20px;
     margin-top: 2px;
     flex-shrink: 0;
 }
 
-.contact-content {
+.index-contact-content {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 2px;
 }
 
-.contact-label {
+.index-contact-label {
     font-weight: 600;
     color: var(--text-inverse);
     font-size: 14px;
 }
 
-.contact-value {
+.index-contact-value {
     color: var(--text-secondary);
     font-size: 14px;
     line-height: 1.4;

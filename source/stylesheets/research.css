@@ -20,16 +20,16 @@
 }
 
 /* Clicked tab design */
-.tabs-container input[type="radio"]:checked + label {
-  background: #f0f0f0; 
+.tabs-container input[type="radio"]:checked+label {
+  background: #f0f0f0;
   color: #333333;
   border-color: #ccc;
   border-bottom: 1px solid #f0f0f0;
 }
 
 /* Sections are hidden */
-.tabs-container section > .content-section,
-.tabs-container > .content-section {
+.tabs-container section>.content-section,
+.tabs-container>.content-section {
   display: none;
   border: 1px solid #ccc;
   border-radius: 0 4px 4px 4px;
@@ -38,8 +38,8 @@
 }
 
 /* Section of selected tab is displayed */
-#tab-intro:checked ~ section #intro-join,
-#tab-papers:checked ~ section #selected-papers,
-#tab-pubs:checked ~ #all-publications {
+#tab-intro:checked~section #intro-join,
+#tab-papers:checked~section #selected-papers,
+#tab-pubs:checked~#all-publications {
   display: block;
 }

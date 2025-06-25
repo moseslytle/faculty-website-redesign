@@ -51,6 +51,7 @@
   animation-delay: var(--delay);
 }
 
+/* Cursor effect */
 .cursor {
   animation:
     typing 2s steps(var(--steps)) forwards,

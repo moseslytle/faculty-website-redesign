@@ -7,6 +7,44 @@
     font-display: swap;
     font-weight: 400;
     src: url(https://cdn.jsdelivr.net/fontsource/fonts/maple-mono@latest/latin-400-normal.woff2) format('woff2'), url(https://cdn.jsdelivr.net/fontsource/fonts/maple-mono@latest/latin-400-normal.woff) format('woff');
+
+    /* Backgrounds */
+    --bg-default: #fcfcfd;
+    /* general body background */
+    --bg-subtle: #f9f9fb;
+    /* cards, sections */
+    --bg-alt: #fdfdfe;
+    /* extra light background */
+    --bg-muted: #f7f9ff;
+    /* muted tone (alt section) */
+
+    /* Interactive Components */
+    --surface-default: #edf2fe;
+    --surface-hover: #dfeaff;
+    --surface-active: #d0dfff;
+    --surface-muted: #eff0f3;
+    --surface-subtle: #e7e8ec;
+    --surface-soft: #e0e1e6;
+
+    /* Borders & Separators */
+    --border-light: #d8d9e0;
+    --border-subtle: #cdced7;
+    --border-muted: #b9bbc6;
+    --border-accent: #bdd1ff;
+    --border-strong: #a6bff9;
+    --border-bold: #87a5ef;
+
+    /* Solid Color Roles */
+    --primary: #3d63dd;
+    --primary-dark: #3657c3;
+    --neutral: #8b8d98;
+    --neutral-muted: #80828d;
+
+    /* Text (Accessible) */
+    --text-link: #395bc7;
+    --text-primary: #1d2e5c;
+    --text-secondary: #62636c;
+    --text-inverse: #1e1f24;
 }
 
 :root {

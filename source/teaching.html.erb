@@ -17,10 +17,11 @@ title: Teaching
           <div class="teaching-card-text-muted">
             Last taught: <%= course.last_taught %>
           </div>
-          <!-- a if check here - -->
-          <a href="<%= course.syllabus %>" class="teaching-card-link">
-            Syllabus
-          </a>
+          <% if course.syllabus.present? %>
+            <a href="<%= course.syllabus %>" class="teaching-card-link">
+              Syllabus
+            </a>
+          <% end %>
         </div>
       </div>
     <% end %>

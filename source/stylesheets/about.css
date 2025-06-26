@@ -1,6 +1,7 @@
 /* Created 6/23/2025 by Moses Lytle - initial css file for the about page that supports tabbed content */
 /* Edited 6/23/2025 by Moses Lytle - added basic typewriter effect for the about section */
 /* Edited 6/24/2025 by Moses Lytle - added comment */
+/* Edited 6/25 2025 by Moses Lytle - Added support for professional Activities */
 
 /* Layout for tab buttons */
 .about-tabs {
@@ -36,12 +37,14 @@
 #tab-research:checked~.about-tabs~.about-sections #content-research,
 #tab-awards:checked~.about-tabs~.about-sections #content-awards,
 #tab-editorial:checked~.about-tabs~.about-sections #content-editorial,
-#tab-appointments:checked~.about-tabs~.about-sections #content-appointments {
+#tab-appointments:checked~.about-tabs~.about-sections #content-appointments,
+#tab-activities:checked~.about-sections #content-activities {
   display: block;
 }
 
 /* Typewriter effect for the about section */
 .typewriter {
+  font-size: clamp(0.45rem, 1.8vw, 1.4rem);
   display: block;
   overflow: hidden;
   white-space: nowrap;

@@ -16,15 +16,62 @@ research_sections:
      modeling and data/error analysis. My goal is to train students to be flexible, independent thinkers who 
      can apply statistical techniques to a range of language-related problems.
 
-    sub_sections:
+    sub_section:
     - id: "join-lab"
       label: "Joining the lab"
       content: |
        The <a href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
        mixing aspects of machine learning with speech and language processing.
        
-       If you are not an OSU student, but want to apply: see <a href="#exampleModal" data-toggle="modal">my note on the application process to OSU</a>.
-       If you are  current OSU student: see the <a href="#exampleModal" data-toggle="modal">"once you are at OSU" section</a> of my note.
+       If you are not an OSU student, but want to apply:
+       <details style="display:inline;">
+         <summary>see my note on the application process to OSU.</summary>
+         <p> 
+         <br>
+           <strong>If you are applying to Ohio State</strong><br>
+           I apologize that I usually cannot give personalized responses to students who contact me about joining the lab, particularly those
+           students applying to Ohio State who have not matriculated. You may feel free to contact me as I will be glad know that you are interested, 
+           but you are likely to receive a form letter in response.
+         </p>
+         <p>
+           <a href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
+           Please note the application deadlines, particularly for fellowships.
+         </p>
+         <br>
+         <p>
+           <strong>On the application process:</strong> complete application files are reviewed by a department-level committee before they are passed to the research areas;
+           I  only see files that have made it through the department-level committee. There is a place on the form to indicate that you have contacted me which will help with routing. 
+           However, the strongest case you can make is by making a strong, focused statement of purpose; this is read by multiple faculty members as we make recommendations for admission and funding.
+           The admissions process takes several months. Research areas don't see folders until well into the new year (late January/early February).
+         </p>
+         <br>
+         <p>
+           <strong> On funding:</strong> the department uses three sources of funding to help graduate students. Not all students are admitted with funding, unfortunately: we just don't have enough
+           resources for everyone. Strong students are placed in a competition for university-level fellowship funding, which usually covers the first year.  The department also makes some offers with 
+           Teaching Assistant (TA funding),  but these resources vary from year to year. Note that professors (like me) don't have the authority to make fellowship or TA offers. Professors do often have
+            Research Assistantship positions (RA); these positions are often funded by using external research grants. However, I do not usually offer funding to incoming students; see the next section for details.
+         </p>
+         <br><br>
+        </details>
+        If you are  current OSU student: 
+        <details style="display:inline;">
+          <summary>see the once you are at OSU section of my note. </summary>
+          <p>
+          <br>
+            <strong>If you are already admitted to/attending Ohio State</strong><br>
+            Congratulations! We're glad to have you here. <br> As mentioned above, I rarely fund first year students in their first term at OSU. This is in part because the external funds available for RAships
+            varies over time and I need to fund student currently in the lab first, and because I like to get to know students and their abilities before putting them into the main line of research.
+            Students also have quite a large coursework committment in their first year;  managing that first term can be a challenge for some. It's also important for the student to know that they match my 
+            advising style. <br> The typical path for grad students to get to know me is to take one of the project-based courses and do well in that: <br>
+              <ul>
+                <li> CSE 5522: Advanced Artificial Intelligence
+                <li> CSE 5525: Foundations of Speech and Language Processing
+                <li> CSE 5539: Advanced Studies in Artificial Intelligence
+              </ul>
+            <br> Students who want to learn more about the area but get closed out of classes might want to enroll for 1 credit of my section of CSE 6539 (typically meets Monday @ 9:10). Students enrolling for credit will be
+            expected to be active participants and contribute to the presentation of papers in the literature.
+          </p>
+        </details>
 
   - id: "papers"
     label: "Selected papers (with commentary)"
@@ -80,7 +127,7 @@ research_sections:
       conference: "Interspeech 2015, Dresden, Germany, 2015"
       title:
         label: "Segmental Conditional Random Fields with Deep Neural Networks as Acoustic Models for First-Pass Word Recognition"
-        url: "papers/scrf_word.pdf"
+        url: "https://efosler.github.io/papers/scrf_word.pdf"
       summary: |
         In this line of research, my lab engaged in a series of studies to build automatic speech recognition systems using direct 
         discriminative models that can combine correlated evidence of linguistic events. This work is the lastest step in this line 
@@ -95,19 +142,19 @@ research_sections:
       see_also:
       - authors: "Y. He and E. Fosler-Lussier"
         label: "Efficient Segmental Conditional Random Fields for One-Pass Phone Recognition"
-        url: "papers/scrf_phone.pdf"
+        url: "https://efosler.github.io/papers/scrf_phone.pdf"
         conference: "Interspeech 2012"
       
     - authors: "R. Prabhavalkar, E. Fosler-Lussier, and K. Livescu"
       conference: "IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), 2011"
       title:
         label: "A Factored Conditional Random Field Model for Articulatory Feature Forced Transcription"
-        url: "papers/asru2011_prabhavalkar.pdf"
+        url: "https://efosler.github.io/papers/asru2011_prabhavalkar.pdf"
       summary: |
         Best Student Paper Award, Interspeech 2012
          
         This paper takes a slightly different approach to articulatory modeling than the Prabhavalkar work described above, starting 
-        from a <a href="papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
+        from a <a href="https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
         as discriminatively trains, a weighted finite state transducer (WFST) representation for the articulatory feature-based model 
         of pronunciation. We use the conditional independence assumptions imposed by the DBN to efficiently convert it into a sequence 
         of WFSTs (factor FSTs) which, when composed, yield the same model as the DBN. We then introduce a linear model of the arc 
@@ -120,7 +167,7 @@ research_sections:
       see_also:
       - authors: "P. Jyothi, K. Livescu, and E. Fosler-Lussier"
         label: "Lexical access experiments with context-dependent articulatory feature-based model"
-        url: "papers/jyothi_etal_ICASSP2011.pdf"
+        url: "https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf"
         conference: "ICASSP 2011"
       - authors: "P. Jyothi, E. Fosler-Lussier, and K. Livescu"
         label: "Discriminative Training of WFST Factors with Application to Pronunciation Modeling"
@@ -148,18 +195,18 @@ research_sections:
       see_also:
       - authors: "R. Prabhavalkar, J. Keshet, K. Livescu, and E. Fosler-Lussier"
         label: "Discriminative Spoken Term Detection with Limited Data"
-        url: "papers/prabhavalkar_etal_MLSLP2012.pdf"
+        url: "https://efosler.github.io/papers/prabhavalkar_etal_MLSLP2012.pdf"
         conference: "Symposium on Machine Learning in Speech and Language Processing (MLSLP), 2012"
       - authors: "R. Prabhavalkar, K. Livescu, E. Fosler-Lussier, J. Keshet"
         label: "Discriminative Articulatory Models for Spoken Term Detection in Low-Resource Conversational Settings"
-        url: "papers/prabhavalkar_ICASSP2013.pdf"
+        url: "https://efosler.github.io/papers/prabhavalkar_ICASSP2013.pdf"
         conference: "Proceedings of ICASSP, 2013"
 
     - authors: "W. Hartmann, A. Narayanan, E. Fosler-Lussier, and D. Wang"
       conference: "IEEE Transactions on Acoustics, Speech, and Language Processing, 21:10, pp 1993-2005, Oct 2013"
       title:
         label: "A Direct Masking Approach to Robust ASR"
-        url: "papers/hartmann_taslp13.pdf"
+        url: "https://efosler.github.io/papers/hartmann_taslp13.pdf"
       summary: |
         One line of research that we have followed is to use some of the discriminative techniques that we have developed in speech 
         recognition in concert with speech separation techniques inspired by (and often in collaboration with) my colleague DeLiang Wang. 
@@ -182,7 +229,7 @@ research_sections:
         conference: "Interspeech 2012" 
       - authors: "W. Hartmann and E. Fosler-Lussier"
         label: "ASR-Driven Top-Down Binary Mask Estimation Using Spectral Priors"
-        url: "papers/hartmann_icassp2012.pdf"
+        url: "https://efosler.github.io/papers/hartmann_icassp2012.pdf"
         conference: "Proc. ICASSP, 2012"
   
     - authors: "P. Raghavan, E. Fosler-Lussier, N. Elhadad, and A. Lai"
@@ -211,7 +258,7 @@ research_sections:
       conference: "Proceedings of the IEEE, 101:5, pp 1054-1075, 2013"
       title:
         label: "Conditional Random Fields in Speech, Audio and Language Processing"
-        url: "papers/IEEE_CRF_SALP_FoslerEtalPreprint.pdf"
+        url: "https://efosler.github.io/papers/IEEE_CRF_SALP_FoslerEtalPreprint.pdf"
       summary: |
         I have also been active in developing review articles to help explain several current topics to wider audiences.  This invited paper gives a broad 
         overview of Conditional Random Fields and their use in various processing tasks.
@@ -220,18 +267,18 @@ research_sections:
       see_also:
       - authors: "M.J.F. Gales, S. Watanabe, and E. Fosler-Lussier"
         label: "Structured Discriminative Models for Speech Recognition"
-        url: "papers/segdisc_2012.pdf"
+        url: "https://efosler.github.io/papers/segdisc_2012.pdf"
         conference: "Signal Processing Magazine, 29:6, pp 70-81, Nov. 2012"
       - authors: "K. Livescu, E. Fosler-Lussier, and F. Metze"
         label: "Subword Modeling for Automatic Speech Recognition: Past, Present, and Emerging Approaches"
-        url: "papers/livescu_etal_SPM2012.pdf"
+        url: "https://efosler.github.io/papers/livescu_etal_SPM2012.pdf"
         conference: "Signal Processing Magazine, 29:6, pp 44-57, Nov. 2012" 
       
     - authors: "J. Morris and E. Fosler-Lussier"
       conference: "IEEE Transactions on Audio, Speech, and Language Processing, 16:3, pp 617-628, March 2008"
       title:
         label: "Conditional Random Fields for Integrating Local Discriminative Classifiers"
-        url: "papers/morris_taslp2008.pdf"
+        url: "https://efosler.github.io/papers/morris_taslp2008.pdf"
       summary: |
         Awarded IEEE Signal Processing Society Best Paper Award in 2010.
 
@@ -245,7 +292,7 @@ research_sections:
       see_also:
       - authors: "E. Fosler-Lussier and J. Morris"
         label: "CRANDEM systems: Conditional Random Field Acoustic Models for Hidden Markov Models"
-        url: "papers/fosler_icassp2008.pdf"
+        url: "https://efosler.github.io/papers/fosler_icassp2008.pdf"
         conference: "International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2008), Las Vegas, Nevada, 2008"
       - authors: "J. Morris and E. Fosler-Lussier"
         label: "CRANDEM: Conditional Random Fields for Word Recognition"
@@ -253,14 +300,14 @@ research_sections:
         conference: "Proceedings of Interspeech, Brighton, UK, 2009"
       - authors: "I. Heintz, E. Fosler-Lussier, and C. Brew"
         label: "Discriminative Input Stream Combination for Conditional Random Field Phone Recognition"
-        url: "papers/heintz_taslp2009.pdf"
+        url: "https://efosler.github.io/papers/heintz_taslp2009.pdf"
         conference: "IEEE Transactions on Audio, Speech, and Language Processing, 18:8, pp 1533-1546, 2009"
 
     - authors: "E. Fosler-Lussier, I. Amdal, and H.-K. J. Kuo"
       conference: "Speech Communication issue on Pronunciation Modeling and Lexicon Adaptation, 46:2, pp. 153-170, 2005"
       title:
         label: "A Framework for Predicting Speech Recognition Errors"
-        url: "papers/fosler_specom2005.pdf"
+        url: "https://efosler.github.io/papers/fosler_specom2005.pdf"
       summary: |
         Much of the work above is devoted to methods of modeling the acoustic-phonetic variation inherent in speech, in order to build better speech recognition models. 
         However, a slightly different way of thinking about variation is to consider the variation in patterns of errors made by a speech recognizer due to many factors 

@@ -1,12 +1,12 @@
 /* Created 06/24/2025 by Paulina Salazar - base css to support research page */
 /* Edited 06/24/2025 by Paulina Salazar - styled tabs so they are grey when selected. */
 
-/* Radio buttons stay hidden */
+/* Radio buttons stay hidden. */
 .tabs-container input[type="radio"] {
   display: none;
 }
 
-/* Labels are designed as tabs */
+/* Labels are designed as tabs. */
 .tabs-container label {
   cursor: pointer;
   padding: 8px 16px;
@@ -19,42 +19,52 @@
   user-select: none;
 }
 
-/* Clicked tab design */
-.tabs-container input[type="radio"]:checked+label {
-  background: #f0f0f0;
+/* Clicked tab design. */
+.tabs-container input[type="radio"]:checked + label {
+  background: #f0f0f0; 
   color: #333333;
   border-color: #ccc;
   border-bottom: 1px solid #f0f0f0;
 }
 
-/* Sections are hidden */
-.tabs-container section>.content-section,
-.tabs-container>.content-section {
+/* Sections are hidden. */
+.tabs-container section > .content-section,
+.tabs-container > .content-section {
   display: none;
   border: 1px solid #ccc;
   border-radius: 0 4px 4px 4px;
   padding: 20px;
   margin-top: 16px;
-  line-height: 2.0;
 }
 
-/* Section of selected tab is displayed */
-#tab-intro:checked~section #intro-join,
-#tab-papers:checked~section #selected-papers,
-#tab-pubs:checked~#all-publications {
+/* Section of selected tab is displayed. */
+#tab-intro:checked ~ section #intro-section,
+#tab-papers:checked ~ section #selected-papers,
+#tab-pubs:checked ~ section #all-publications {
   display: block;
 }
 
-/* Add spacing for bulleted lists. */
-.content-section ul li {
-  margin-bottom: 16px;
-}
-
 /* Add spacing between parent and child section. */
-#intro-join > h3 {
-  margin-top: 32px;
+#intro-section > h3 {
+  margin-top: 48px;
 }
 
-#intro-join > h3 + p {
-  margin-top: 16px;
+/* Add spacing between paper list in Selected Papers (with commentary). */
+#selected-papers .papers-list > li {
+  margin-bottom: 32px;
+}
+
+/* Add spacing between publication list in All Publications. */
+#all-publications ul > li {
+  margin-bottom: 32px;
+}
+
+/* Add spacing below h2 in All Publications. */
+#all-publications > h2 {
+  margin-bottom: 32px;
+}
+
+/* Add spacing below h2 in Selected Papers (with commentary). */
+#selected-papers > h2 {
+  margin-bottom: 32px; 
 }

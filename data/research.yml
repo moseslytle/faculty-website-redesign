@@ -1,4 +1,5 @@
 # Created 06/23/2025 by Paulina Salazar - saved the information from the Research and Publications to the YAML file.
+# Edited 06/26/2025 by Paulina Salazar - rewrote part of Joining the Lab to show hidden section in site.
 
 id: "main-research"
 
@@ -23,12 +24,12 @@ research_sections:
        The <a href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
        mixing aspects of machine learning with speech and language processing.
        
-       If you are not an OSU student, but want to apply:
-       <details style="display:inline;">
-         <summary>see my note on the application process to OSU.</summary>
-         <p> 
-         <br>
-           <strong>If you are applying to Ohio State</strong><br>
+       If you are not an OSU student, but want to apply: see my note on the application process to OSU. If you are  current OSU student: 
+        <details style="display:inline;">
+          <summary>see the once you are at OSU section of my note. </summary>
+          <p>
+          <br>
+          <strong>If you are applying to Ohio State</strong><br>
            I apologize that I usually cannot give personalized responses to students who contact me about joining the lab, particularly those
            students applying to Ohio State who have not matriculated. You may feel free to contact me as I will be glad know that you are interested, 
            but you are likely to receive a form letter in response.
@@ -51,13 +52,8 @@ research_sections:
            Teaching Assistant (TA funding),  but these resources vary from year to year. Note that professors (like me) don't have the authority to make fellowship or TA offers. Professors do often have
             Research Assistantship positions (RA); these positions are often funded by using external research grants. However, I do not usually offer funding to incoming students; see the next section for details.
          </p>
-         <br><br>
-        </details>
-        If you are  current OSU student: 
-        <details style="display:inline;">
-          <summary>see the once you are at OSU section of my note. </summary>
-          <p>
-          <br>
+         <br>
+         <p>
             <strong>If you are already admitted to/attending Ohio State</strong><br>
             Congratulations! We're glad to have you here. <br> As mentioned above, I rarely fund first year students in their first term at OSU. This is in part because the external funds available for RAships
             varies over time and I need to fund student currently in the lab first, and because I like to get to know students and their abilities before putting them into the main line of research.

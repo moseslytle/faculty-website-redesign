@@ -2,6 +2,7 @@
 title: Teaching
 ---
 <!--Created 06/24/2025 By Joshua Zhang -->
+<!--Edited 06/27/2025 By Joshua Zhang, fix the bug for partially displayed image -->
 <!-- This page display teaching courses and outcomes as cards-->
 
 <div class="teaching-container">
@@ -41,7 +42,7 @@ title: Teaching
 
           <% if resource.image %>
             <div class="mt-2">
-              <%= image_tag resource.image, alt: "#{resource.title} screenshot", class: "card-img" %>
+              <%= image_tag resource.image, alt: "#{resource.title} screenshot", class: "teaching-card-img mt-2" %>
             </div>
           <% end %>
 

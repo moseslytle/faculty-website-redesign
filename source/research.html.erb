@@ -1,5 +1,6 @@
 <!-- Created 06/24/2025 by Paulina Salazar - base HTML page that displays research and publications. -->
 <!-- Edited 06/25/2025 by Paulina Salazar - rewrote code so it is shorter, and site now shows all links. -->
+<!-- Edited 06/27/2025 by Paulina Salazar - rewrote comments to clarify shortened code. -->
 
 <!-- research.yml -->
 <% main_research = data.research %>
@@ -10,7 +11,7 @@
 <!-- Imported CSS file -->
 <link rel="stylesheet" href="stylesheets/research.css" />
 
-<div class="tabs-container">
+<div class="research-tabs-container">
   <!-- Radio buttons used as tab selectors -->
   <input type="radio" name="tabs" id="tab-intro" checked>
   <label for="tab-intro">Intro &amp; Joining Lab</label>
@@ -35,6 +36,7 @@
     <div class="content-section" id="selected-papers">
      <h2><%= papers_section.label %></h2>
     
+     <!-- List each paper with Authors and Conference bolded -->
      <ul class="papers-list">
        <% papers_section.papers.each do |paper| %>
          <li>
@@ -46,6 +48,7 @@
             <p><strong>Conference:</strong> <%= paper.conference %></p>
             <p><%= paper.summary.html_safe %></p>
             
+            <!-- If the paper has a see also page, it will list the references. -->
             <% if paper.see_also %>
               <p><strong>See also:</strong></p>
               <ul class="see-also-list">
@@ -67,6 +70,7 @@
     <div class="content-section" id="all-publications">
       <h2>All Publications</h2>
 
+      <!-- Use bibtex_helper functions to group entries by year, then bullet list each entry. -->
       <% grouped = bibtex_entries_grouped %>
       <% grouped.each do |year, entries| %>
         <h3><%= year %></h3>

@@ -1,5 +1,5 @@
 /* Created 06/24/2025 by Joshua, teaching page css */
-
+/* Edited 06/26/2025 by Joshua, fix the bug of partially displayed images */
 .teaching-container {
   font-family: var(--font-body);
   color: var(--text-primary);
@@ -52,10 +52,12 @@
 }
 
 .teaching-card-img {
+  display: block;
   width: 100%;
   height: auto;
+  object-fit: contain;
   border-radius: 0.25rem;
-  margin: 0 0 0.75rem;
+  margin-bottom: 0.75rem;
 }
 
 .teaching-card-video {

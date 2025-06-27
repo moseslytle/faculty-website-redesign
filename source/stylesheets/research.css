@@ -1,13 +1,14 @@
 /* Created 06/24/2025 by Paulina Salazar - base css to support research page */
 /* Edited 06/24/2025 by Paulina Salazar - styled tabs so they are grey when selected. */
+/* Edited 06/27/2025 by Paulina Salazar - renamed tabs-containers to specify they are only for research file. */
 
 /* Radio buttons stay hidden. */
-.tabs-container input[type="radio"] {
+.research-tabs-container input[type="radio"] {
   display: none;
 }
 
 /* Labels are designed as tabs. */
-.tabs-container label {
+.research-tabs-container label {
   cursor: pointer;
   padding: 8px 16px;
   border: 1px solid #aaa;
@@ -20,7 +21,7 @@
 }
 
 /* Clicked tab design. */
-.tabs-container input[type="radio"]:checked + label {
+.research-tabs-container input[type="radio"]:checked + label {
   background: #f0f0f0; 
   color: #333333;
   border-color: #ccc;
@@ -28,8 +29,8 @@
 }
 
 /* Sections are hidden. */
-.tabs-container section > .content-section,
-.tabs-container > .content-section {
+.research-tabs-container section > .content-section,
+.research-tabs-container > .content-section {
   display: none;
   border: 1px solid #ccc;
   border-radius: 0 4px 4px 4px;

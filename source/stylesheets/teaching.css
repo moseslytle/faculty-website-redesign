@@ -8,7 +8,7 @@
 }
 
 .teaching-container > h2 {
-  font-family: var(--font-heading);
+  font-family: var(--font-body);
   color: var(--primary);
   font-size: 2rem;
   margin: 0 0 1.5rem;

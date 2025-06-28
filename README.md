@@ -7,6 +7,7 @@ Overall Project Manager: Moses S. Lytle
 
 Meeting Manager: Joshua Zhang
 # Site Map
+![Demo Preview](https://i.imgur.com/u4nwmzv.png)
 
 # Meeting Reports
 ##  Meeting 1 Report

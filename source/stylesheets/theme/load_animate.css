@@ -1,0 +1,19 @@
+/* Created 06/26/2025 by Paulina Salazar - fade-in animation implemented. */
+
+/* Animation for page to fade in when it is loaded. */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fadeIn {
+  animation-name: fadeIn;
+  animation-duration: 1s; 
+  animation-fill-mode: both; 
+  animation-timing-function: ease-in; 
+}
+

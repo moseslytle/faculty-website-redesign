@@ -1,0 +1,34 @@
+---
+title: Students
+---
+<!--Created 06/27/2025 By Linus Xiong - -->
+<!--Edited 06/28/2025 By Linus Xiong - able to display all students from data-->
+<%
+  # Use auxiliary functions to process various types of students and add categorized information
+  current_students = add_category_info(data.student.current_students || [], "Current", "current-student")
+  phd_graduates = add_category_info(data.student.phd_graduates || [], "Ph.D. Graduates", "phd-graduate")
+  postdocs = add_category_info(data.student.postdocs || [], "Postdoctoral", "postdoc")
+  ms_bs_graduates = add_category_info(data.student.ms_bs_graduates || [], "MS/BS Graduates", "ms-graduate")
+
+  # Merge all student data
+  all_students = current_students + phd_graduates + postdocs + ms_bs_graduates
+
+  # Array of predefined styles
+  colors = [1, 2, 3, 4, 5, 6, 7, 8]
+%>
+<div class="word-cloud-wrapper">
+  <div class="word-cloud">
+    <% all_students.each_with_index do |student, index| %>
+      <%
+          tooltip_info = build_student_tooltip(student)
+          color_class = "color-#{colors[index % colors.length]}"
+          category_class = student[:category] || ""
+      %>
+
+      <div class="tooltip name-tag size-1 <%= color_class %> <%= category_class %>"
+           data-tooltip="<%= tooltip_info %>">
+        <%= student[:name] %>
+      </div>
+    <% end %>
+  </div>
+</div>

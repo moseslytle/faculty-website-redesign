@@ -1,0 +1,68 @@
+/* Created 6/26/2025 by Moses Lytle - Global hover animations for component library */
+
+:root {
+    --smooth-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --smooth-duration: 1.6s;
+}
+
+/* Lift and scale */
+.hover-smooth-lift {
+    transition:
+        transform var(--smooth-duration) var(--smooth-ease),
+        box-shadow var(--smooth-duration) var(--smooth-ease);
+}
+
+.hover-smooth-lift:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08),
+        0 16px 48px rgba(0, 0, 0, 0.12);
+}
+
+/*  background bolor shift  */
+.hover-smooth-bg {
+    transition:
+        background-color var(--smooth-duration) var(--smooth-ease),
+        color var(--smooth-duration) var(--smooth-ease);
+}
+
+.hover-smooth-bg:hover {
+    background-color: var(--primary-dark);
+    color: white;
+}
+
+/*  link Underline slide from the left  */
+.hover-smooth-underline {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    transition: color var(--smooth-duration) var(--smooth-ease);
+}
+
+.hover-smooth-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    height: 2px;
+    width: 0%;
+    background: currentColor;
+    transition: width var(--smooth-duration) var(--smooth-ease);
+}
+
+.hover-smooth-underline:hover::after {
+    width: 100%;
+}
+
+.hover-smooth-underline:hover {
+    color: var(--primary-dark);
+}
+
+/*  Opacity fade on hover  */
+.hover-smooth-fade {
+    transition: opacity var(--smooth-duration) var(--smooth-ease);
+}
+
+.hover-smooth-fade:hover {
+    opacity: 0.4;
+}

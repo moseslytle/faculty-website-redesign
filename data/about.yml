@@ -1,6 +1,6 @@
 # Created 6/23/2025 by Moses Lytle - Initial import of website information of Bio and Appointments to YAML file
 # Edited 6/25/2025 by Moses Lytle - Rmemoved paraphrased content with explicit content from website, added professional activies
-# Edited 6/27/2025 by Moses Lytle - Added Links to related sections by using the link key for them
+
 name: "Eric Fosler-Lussier"
 title: "John I. Makhoul Professor and Acting Department Chair"
 
@@ -127,3 +127,51 @@ typewriter_sections:
         link: ""
       - title: "Reviewer for Speech Communication; Computer, Speech and Language; Computational Linguistics; IEEE TASLP; IEEE SMC; MLJ; JASA."
         link: ""
+
+
+fun_stuff:
+  - title: "Music Diplomacy Maps"
+    description: >
+      I like to work with mapping software and created the maps and tour database interface for Danielle Fosler-Lussier's "Music in America's Cold War Diplomacy"
+    image: "https://efosler.github.io/img/musicdiplomacy.png"
+    link: "https://musicdiplomacy.org/database.html"
+    background_type: "dark"
+
+  - title: "Published musicologist! (Not really)"
+    description: >
+      As a result of the above work, Danielle and I wrote a blog article for Musicology Now.
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=400&fit=crop" # This is a placeholder, as the original was missing
+    link: "http://www.musicologynow.org/2015/06/rethinking-historical-data-foray-into.html"
+    background_type: "light" #
+
+  - title: "Music on the Move Maps"
+    description: >
+      The cool thing about having an awesome spouse who writes books about music and globalization is that you keep getting chances to play with maps. I was glad that she asked me to work on the maps for Music on the Move, an open access book available (soon) at the University of Michigan Press. I've open sourced the maps (which themselves built on various sources).
+    image: "https://efosler.github.io/img/motmmaps.jpg"
+    links:
+      - url: "http://musiconthemove.org"
+        text: "Link"
+      - url: "https://github.com/efosler/MusicOnTheMove"
+        text: "GitHub"
+    background_type: "dark"
+
+  - title: "Scouting"
+    description: >
+      I volunteer with the Boy Scouts of America. And I like coffee.
+    image: "https://efosler.github.io/img/coffee.jpg"
+    background_type: "dark"
+
+  - title: "Cooking"
+    description:
+    image: "https://efosler.github.io/img/peppers.png"
+    background_type: "dark"
+
+  - title: "Cooking"
+    description:
+    image: "https://efosler.github.io/img/frenchtoast.jpg"
+    background_type: "light"
+
+  - title: "Cooking"
+    description:
+    image: "https://efosler.github.io/img/pie.jpg"
+    background_type: "dark" #

@@ -1,0 +1,67 @@
+/* Created 06/28/2025 By Linus Xiong - create students css style */
+.word-cloud {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.name-tag {
+    position: relative;
+    padding: 8px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    user-select: none;
+    transform-origin: center;
+}
+
+.name-tag:hover {
+    transform: scale(1.1) rotate(-2deg);
+    z-index: 100;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+
+.name-tag:active {
+    transform: scale(1.05) rotate(1deg);
+}
+
+.size-1 { font-size: 0.9rem; }
+
+.color-1 { background: rgba(255, 107, 107, 0.85); color: white; }
+.color-2 { background: rgba(78, 205, 196, 0.85); color: white; }
+.color-3 { background: rgba(255, 185, 0, 0.85); color: white; }
+.color-4 { background: rgba(129, 236, 236, 0.85); color: #333; }
+.color-5 { background: rgba(255, 121, 198, 0.85); color: white; }
+.color-6 { background: rgba(162, 155, 254, 0.85); color: white; }
+.color-7 { background: rgba(255, 177, 101, 0.85); color: white; }
+.color-8 { background: rgba(108, 92, 231, 0.85); color: white; }
+
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-8px) rotate(1deg); }
+    66% { transform: translateY(4px) rotate(-1deg); }
+}
+
+.name-tag {
+    animation: float 8s ease-in-out infinite;
+}
+
+.name-tag:nth-child(2n) { animation-delay: -2s; animation-duration: 7s; }
+.name-tag:nth-child(3n) { animation-delay: -4s; animation-duration: 9s; }
+.name-tag:nth-child(5n) { animation-delay: -1s; animation-duration: 6s; }
+.name-tag:nth-child(7n) { animation-delay: -3s; animation-duration: 8s; }
+.name-tag:nth-child(11n) { animation-delay: -5s; animation-duration: 10s; }
+
+.name-tag:hover {
+    animation-play-state: paused;
+}

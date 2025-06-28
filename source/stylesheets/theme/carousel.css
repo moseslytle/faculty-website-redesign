@@ -1,0 +1,288 @@
+/*
+  Created 06/27/2025 By Linus Xiong - creat carousel
+  Edited 06/28/2025 By Linus Xiong - Enhanced slide content readability and styling
+*/
+
+/* Carousel wrapper - contains all slides */
+.carousel-container {
+    max-width: 1000px;
+    width: 100%;
+    position: relative;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual slide styling */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: opacity 0.5s ease-in-out; /* Smooth transition for slide changes */
+}
+
+/* Radio inputs for slide selection - hidden but functional */
+.carousel input[type="radio"] {
+    display: none;
+}
+
+/* Active slide states */
+.carousel input:nth-child(1):checked ~ .slides .slide:nth-child(1),
+.carousel input:nth-child(2):checked ~ .slides .slide:nth-child(2),
+.carousel input:nth-child(3):checked ~ .slides .slide:nth-child(3),
+.carousel input:nth-child(4):checked ~ .slides .slide:nth-child(4),
+.carousel input:nth-child(5):checked ~ .slides .slide:nth-child(5),
+.carousel input:nth-child(6):checked ~ .slides .slide:nth-child(6),
+.carousel input:nth-child(7):checked ~ .slides .slide:nth-child(7),
+.carousel input:nth-child(8):checked ~ .slides .slide:nth-child(8),
+.carousel input:nth-child(9):checked ~ .slides .slide:nth-child(9) {
+    opacity: 1;
+    z-index: 10;
+}
+
+/* Slides container */
+.slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Navigation dots container */
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+/* Navigation dot styling */
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.carousel input:nth-child(1):checked ~ .carousel-nav .nav-dot:nth-child(1),
+.carousel input:nth-child(2):checked ~ .carousel-nav .nav-dot:nth-child(2),
+.carousel input:nth-child(3):checked ~ .carousel-nav .nav-dot:nth-child(3),
+.carousel input:nth-child(4):checked ~ .carousel-nav .nav-dot:nth-child(4),
+.carousel input:nth-child(5):checked ~ .carousel-nav .nav-dot:nth-child(5),
+.carousel input:nth-child(6):checked ~ .carousel-nav .nav-dot:nth-child(6),
+.carousel input:nth-child(7):checked ~ .carousel-nav .nav-dot:nth-child(7),
+.carousel input:nth-child(8):checked ~ .carousel-nav .nav-dot:nth-child(8),
+.carousel input:nth-child(9):checked ~ .carousel-nav .nav-dot:nth-child(9) {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+
+/* Arrow navigation */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    display: none; /* Hide all arrows by default */
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 20;
+    font-size: 20px;
+    color: white;
+    user-select: none;
+}
+
+.arrow:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.arrow-prev {
+    left: 20px;
+}
+
+.arrow-next {
+    right: 20px;
+}
+
+/* Show appropriate arrows based on current slide */
+.carousel input:nth-child(1):checked ~ .prev-from-1,
+.carousel input:nth-child(1):checked ~ .next-from-1 {
+    display: flex;
+}
+
+.carousel input:nth-child(2):checked ~ .prev-from-2,
+.carousel input:nth-child(2):checked ~ .next-from-2 {
+    display: flex;
+}
+
+.carousel input:nth-child(3):checked ~ .prev-from-3,
+.carousel input:nth-child(3):checked ~ .next-from-3 {
+    display: flex;
+}
+
+.carousel input:nth-child(4):checked ~ .prev-from-4,
+.carousel input:nth-child(4):checked ~ .next-from-4 {
+    display: flex;
+}
+
+.carousel input:nth-child(5):checked ~ .prev-from-5,
+.carousel input:nth-child(5):checked ~ .next-from-5 {
+    display: flex;
+}
+
+.carousel input:nth-child(6):checked ~ .prev-from-6,
+.carousel input:nth-child(6):checked ~ .next-from-6 {
+    display: flex;
+}
+
+.carousel input:nth-child(7):checked ~ .prev-from-7,
+.carousel input:nth-child(7):checked ~ .next-from-7 {
+    display: flex;
+}
+
+.carousel input:nth-child(8):checked ~ .prev-from-8,
+.carousel input:nth-child(8):checked ~ .next-from-8 {
+    display: flex;
+}
+
+.carousel input:nth-child(9):checked ~ .prev-from-9,
+.carousel input:nth-child(9):checked ~ .next-from-9 {
+    display: flex;
+}
+
+/* Slide content styling */
+.slide-content {
+    text-align: center;
+    padding: 40px;
+    border-radius: 12px;
+    /* Add a semi-transparent overlay to ensure text readability */
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    max-width: 80%;
+}
+
+/*
+  Add specific classes to your slides in the HTML
+  to handle different background brightness.
+*/
+.slide.light-bg .slide-content {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.slide.light-bg .slide-title,
+.slide.light-bg .slide-subtitle {
+    color: #333; /* Dark text for light backgrounds */
+    text-shadow: 0 2px 4px rgba(255, 255, 255, 0.3);
+}
+
+.slide.light-bg .slide-link {
+    color: #000;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.slide.light-bg .slide-link:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.slide-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.slide-subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+}
+
+.slide-links {
+    margin-top: 20px;
+}
+
+.slide-link {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.slide-link:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .carousel {
+        height: 300px;
+    }
+
+    .slide-title {
+        font-size: 2rem;
+    }
+
+    .slide-subtitle {
+        font-size: 1rem;
+    }
+
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .arrow-left {
+        left: 10px;
+    }
+
+    .arrow-right {
+        right: 10px;
+    }
+}

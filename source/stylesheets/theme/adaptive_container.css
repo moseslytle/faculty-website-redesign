@@ -1,0 +1,29 @@
+/* Created 06/26/2025 by Paulina Salazar - adaptive containers implemented. */
+/* Edited 06/27/2025 by Paulina Salazar - improved sizing. */
+/* Edited 06/28/2025 by Paulina Salazar - removed flex, display is block now. */
+
+/* Adaptive containers will resize depending on window. */
+.adaptive-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  display: flex;
+}
+
+/* Phone screens */
+@media (max-width: 799px) {
+  .adaptive-container {
+    padding: 12px 24px;
+    width: 95%;
+    flex-direction: column;
+  }
+}
+
+/* Computer screens */
+@media (min-width: 800px) {
+  .adaptive-container {
+    padding: 32px 64px;
+    width: 80%;
+    align-items: flex-start;
+  }
+}

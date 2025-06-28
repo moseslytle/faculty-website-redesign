@@ -74,64 +74,6 @@ Meeting Manager: Joshua Zhang
 - Conduct an evenly participated standup between members
 - Begin outlining Sprint 2 tasks in greater detail and begin. 
 
-# Contributions
-
-# Sprint #1 – Project Setup
-
-### Sprint Goal
-
-The goal of Sprint 1 is to complete structured data collection—such as student data, publication data, and work experience data—into YAML files for structured display using ERB, rather than hard coding into HTML files.
-
-The foundational page structure for each page will also be created. Each team member will focus on one or two sections (e.g., `index.html`, `about.html`, `research.html`, `teaching.html`, `student.html`). Header and footer templates will also be implemented.
-
-### Detailed Functionality
-
-- All content from the professor's original website is documented in structured YAML files.
-- Each major page (`index`, `about`, `research`, `teaching`, `students`) will be built using ERB templates populated from YAML.
-- Each page should support basic user interaction and navigation tools.
-- A plain-text version of content will be created for accessibility and testing.
-
-### Team Member Work Allocation
-
-- **Moses**
-  - Collect data from the About section.
-  - Create corresponding YAML and populate fields on `about.html`.
-  - Set up basic layout and functionality instructions for `about.html`.
-
-- **Linus**
-  - Collect student data into YAML files.
-  - Build `index.html` and `student.html` structures.
-  - Implement `_header.erb` and `_footer.erb` templates.
-
-- **Paulina**
-  - Gather information for publications and research pages.
-  - Create YAML files and `research.html` page.
-
-- **Joshua**
-  - Collect and organize data for teaching and courses into YAML.
-  - Implement teaching/course page.
-  - Create a plain-text HTML version for teaching and student sections.
-
-### Deliverables for Sprint 1
-
-- **Moses**
-  - Functional `about.html` page displaying YAML data.
-  - Initial functionality for user interactions.
-  - Skeleton ready for next sprint.
-
-- **Linus**
-  - Working `index.html` page with structure.
-  - YAML-formatted student data displayed dynamically.
-  - Completed `_header.erb` and `_footer.erb`.
-
-- **Joshua**
-  - YAML files for teaching and student content.
-  - Plain-text HTML page for teaching and course data.
-  - Basic display and interaction functions.
-
-- **Paulina**
-  - Functional `research.html` page using YAML data.
-  - Includes research and publications content.
 
 ## Meeting 2 Report: Pre Standup and Stand Up
 
@@ -191,9 +133,133 @@ The foundational page structure for each page will also be created. Each team me
 **Time:** 6:00 PM EST  
 **Agenda:**  
 - Share early results of updated components and unified styles  
-- Begin integrating reusable layouts and partials  
-- Ensure YAML content is structured consistently  
-- Prepare for standup report and mid-sprint status update  
+- Prepare for tech tasks assignemnt by prepping lists of proposed frameworks
+- Think of all possible componentes needed for theme.
+  
+## Meeting 3 Report: Tech Tasks Planning and Theme Implementation
+
+**Date:** June 26, 2025  
+**Duration:** ~1 Hours  
+**Location:** Dreese Lab  
+**Attendance:** All present
+
+---
+
+### Meeting Goals
+
+- Finalize proposed frameworks for our Tech Tasks assignment  
+- Align on team expectations and approach to component-based CSS and theming  
+- Break down project into clearly defined tasks for improved team collaboration  
+- Clarify and agree on general project workflow and Git/GitHub process  
+
+---
+
+### Personal Goals
+
+- **Moses:**  
+  - suggest a task breakdown session to help organize next steps for component and theme work  
+  - Propose a system for modular CSS using reusable, themed components
+  - Pitch frameworks with personal experience around
+
+- **Linus:**  
+  - Evaluate potential frameworks for the Tech Tasks assignment
+  - Research each proposal and disucuss with team 
+  - Propose components for a scalable CSS library  
+
+- **Paulina:**  
+  - Ask question about YAML formatting and maintainability  
+  - Collaborate with teammates to create style integration   
+
+- **Joshua:**  
+  - Review current CSS and HTML for consistency and changes  
+  - talk about style guide practices for the team to follow moving forward  
+
+---
+
+### Discussion Summary
+
+- The team proposed multiple frameworks to do the Tech Tasks assignment  
+- We agreed on a component-based approach to theming, with global variables, reusable styles, and scoped class structures  
+- A generalized workflow was agreed upon, involving feature branches, pull requests, review sweeps, and integration 
+- As a team, we brainstormed and listed all remaining tasks needed to finish the theme, ERB templating, and component integration  
+- Each member volunteered for future responsibilities based on their own interest
+
+---
+
+### Expected Deliverables
+
+- A finalized base stylesheet (`theme.css`) containing global variables and resets  
+- Component-level CSS partials reated and integrated (Navbar, cards, background, hover, containers, carousel, tooltip...etc)
+- A general guide outlining CSS structure, naming conventions, and usage guidelines
+- Updated Github Projects board with SPrint 3.5 to allocate tasks and progress.
+    
+---
+
+### Next Meeting
+
+**Date:** June 28, 2025  
+**Time:** 6:30 PM EST  
+**Agenda:**  
+- Share progress on component implementation  
+- Begin applying finalized styles across pages  
+- Get ready for final submission review.
+
+# Sprint #1 – Project Setup
+
+### Sprint Goal
+
+The goal of Sprint 1 is to complete structured data collection—such as student data, publication data, and work experience data—into YAML files for structured display using ERB, rather than hard coding into HTML files.
+
+The foundational page structure for each page will also be created. Each team member will focus on one or two sections (e.g., `index.html`, `about.html`, `research.html`, `teaching.html`, `student.html`). Header and footer templates will also be implemented.
+
+### Detailed Functionality
+
+- All content from the professor's original website is documented in structured YAML files.
+- Each major page (`index`, `about`, `research`, `teaching`, `students`) will be built using ERB templates populated from YAML.
+- Each page should support basic user interaction and navigation tools.
+- A plain-text version of content will be created for accessibility and testing.
+
+### Team Member Work Allocation
+
+- **Moses**
+  - Collect data from the About section.
+  - Create corresponding YAML and populate fields on `about.html`.
+  - Set up basic layout and functionality instructions for `about.html`.
+
+- **Linus**
+  - Collect student data into YAML files.
+  - Build `index.html` and `student.html` structures.
+  - Implement `_header.erb` and `_footer.erb` templates.
+
+- **Paulina**
+  - Gather information for publications and research pages.
+  - Create YAML files and `research.html` page.
+
+- **Joshua**
+  - Collect and organize data for teaching and courses into YAML.
+  - Implement teaching/course page.
+  - Create a plain-text HTML version for teaching and student sections.
+
+### Deliverables for Sprint 1
+
+- **Moses**
+  - Functional `about.html` page displaying YAML data.
+  - Initial functionality for user interactions.
+  - Skeleton ready for next sprint.
+
+- **Linus**
+  - Working `index.html` page with structure.
+  - YAML-formatted student data displayed dynamically.
+  - Completed `_header.erb` and `_footer.erb`.
+
+- **Joshua**
+  - YAML files for teaching and student content.
+  - Plain-text HTML page for teaching and course data.
+  - Basic display and interaction functions.
+
+- **Paulina**
+  - Functional `research.html` page using YAML data.
+  - Includes research and publications content.
 
 
 

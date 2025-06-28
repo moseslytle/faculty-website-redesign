@@ -1,55 +1,41 @@
+# Edited 06/23/2025 By Linus Xiong add pretty url
+# Edited 06/27/2025 By Linus Xiong add gzip compression and minify css, and add a helper method import theme css
 require_relative 'helpers/bibtex_helper'
-
-# Activate and configure extensions
-# https://middlemanapp.com/advanced/configuration/#configuring-extensions
 
 activate :autoprefixer do |prefix|
   prefix.browsers = "last 2 versions"
 end
-
-# Layouts
-# https://middlemanapp.com/basics/layouts/
 
 # Per-page layout changes
 page '/*.xml', layout: false
 page '/*.json', layout: false
 page '/*.txt', layout: false
 
+# gzip compression increases website access speed
+activate :gzip
+
+# minify css when middleman build
+configure :build do
+  activate :minify_css
+end
+
 # Create a folder for each webpage
 activate :directory_indexes
-# With alternative layout
-# page '/path/to/file.html', layout: 'other_layout'
-
-# Proxy pages
-# https://middlemanapp.com/advanced/dynamic-pages/
-
-# proxy(
-#   '/this-page-has-no-template.html',
-#   '/template-file.html',
-#   locals: {
-#     which_fake_page: 'Rendering a fake page with a local variable'
-#   },
-# )
-
-# Helpers
-# Methods defined in the helpers block are available in templates
-# https://middlemanapp.com/basics/helper-methods/
-
-# helpers do
-#   def some_helper
-#     'Helping'
-#   end
-# end
 
 helpers do
   include BibtexHelper
 end
 
-# Build-specific configuration
-# https://middlemanapp.com/advanced/configuration/#environment-specific-settings
+# a helper method to add all theme css file to layout
+helpers do
+  def import_stylesheets_from_directory(directory)
+    stylesheet_files = Dir.glob("source/stylesheets/#{directory}/*.{css}")
+                          .map { |file| File.basename(file, File.extname(file)) }
 
-# configure :build do
-#   activate :minify_css
-#   activate :minify_javascript, compressor: Terser.new
-# end
+    stylesheet_files.map do |file|
+      stylesheet_link_tag "#{directory}/#{file}"
+    end.join("\n").html_safe
+  end
+end
+
 

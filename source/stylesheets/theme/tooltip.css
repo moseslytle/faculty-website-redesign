@@ -1,0 +1,64 @@
+/* Created 06/27/2025 By Linus Xiong - creat tooltip style, and support top tooltip and bottom tooltip */
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    background-color: var(--primary);
+    color: var(--surface-default);
+    font-size: small;
+    padding: 0.6em 1.2em;
+    border-radius: 100px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    white-space: nowrap;
+    z-index: 10;
+    line-height: 1.2;
+    min-height: 1.2em;
+    display: flex;
+    align-items: center;
+
+    /* initial state */
+    opacity: 0;
+    transform: translateY(-25px) rotate(25deg);
+    transition: 200ms cubic-bezier(0.84, -0.57, 0.58, 1);
+
+    bottom: 100%;
+    left: 50%;
+    transform-origin: center bottom;
+}
+
+.tooltip:hover::after {
+    opacity: 1;
+    transform: translateY(-10px) rotate(0) translateX(-50%);
+    margin-left: 0;
+    left: 50%;
+}
+
+.tooltip-top::after {
+    bottom: 100%;
+    left: 50%;
+    margin-left: -50px;
+}
+
+.tooltip-top:hover::after {
+    transform: translateY(-10px) rotate(0) translateX(-50%);
+    margin-left: 0;
+    left: 50%;
+}
+
+.tooltip-bottom::after {
+    top: 100%;
+    left: 50%;
+    margin-left: -50px;
+    transform: translateY(25px) rotate(-25deg);
+}
+
+.tooltip-bottom:hover::after {
+    transform: translateY(10px) rotate(0) translateX(-50%);
+    margin-left: 0;
+    left: 50%;
+}

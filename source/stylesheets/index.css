@@ -55,28 +55,6 @@
     background-color: var(--surface-hover);
 }
 
-.index-button-group a::after {
-    font-size: small;
-    content: attr(hover-text);
-    position: absolute;
-    background-color: var(--primary);
-    color: var(--surface-default);
-    text-decoration: none;
-    padding: 0.5em 1em;
-    border-radius: 100px;
-    box-shadow: 0 5px 10px rgb(0, 0, 0, 0.05);
-    transform: translateY(-25px) rotate(25deg);
-    opacity: 0;
-    z-index: 10;
-    transition: 200ms cubic-bezier(0.84,-0.57, 0.58, 1);
-}
-
-.index-button-group a:hover::after{
-    transform: translateY(-50px) rotate(0);
-    opacity: 1;
-    transition: 200ms cubic-bezier(0.84,-0.57, 0.58, 1);
-}
-
 .index-contact-list {
     display: grid;
     grid-template-columns: 1fr 1fr;

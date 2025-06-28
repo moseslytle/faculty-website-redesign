@@ -1,24 +1,27 @@
+---
+title: About
+---
+
 <!-- Created 6/23/2025 by Moses Lytle, Initial html page that contains information from Bio and Appointments section -->
 <!-- Edited 6/23/2025 by Moses Lytle, Added typewriter effect support for each section of the about page -->
 <!-- Edited 6/24/2025 by Moses Lytle, refactored to use layout.erb -->
 <main>
   <div class="carousel-container">
     <div class="carousel">
-      <!-- Radio inputs for slide control -->
-      <% data.about.fun_stuff.each_with_index do |item, index| %>
-        <input type="radio" name="carousel" id="slide<%= index + 1 %>" <%= 'checked' if index == 0 %>>
+      <% data.about.fun_stuff.each_with_index do |_, index| %>
+        <input type="radio" name="carousel" id="slide<%= index + 1 %>" <%= 'checked' if index == 0 %> />
       <% end %>
 
-      <!-- Slide container -->
       <div class="slides">
         <% data.about.fun_stuff.each_with_index do |item, index| %>
-          <!-- Slide <%= index + 1 %> -->
-          <div class="slide" style="background-image: url('<%= item.image || item.images&.first || 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=400&fit=crop' %>');">
+          <%
+            slide_class = item.background_type == 'light' ? 'slide light-bg' : 'slide'
+          %>
+          <div class="<%= slide_class %>" style="background-image: url('<%= item.image || 'https://images.unsplash.com/photo-1592636120953-3d2b28ebfd69?w=800&h=400&fit=crop' %>');">
             <div class="slide-content">
               <div class="slide-title"><%= item.title %></div>
               <div class="slide-subtitle"><%= item.description %></div>
 
-              <!-- Links section -->
               <% if item.link || item.links %>
                 <div class="slide-links">
                   <% if item.link %>
@@ -37,17 +40,17 @@
         <% end %>
       </div>
 
-      <!-- Navigation arrows -->
       <% total_slides = data.about.fun_stuff.length %>
-      <% (1..total_slides).each do |current| %>
-        <% prev_slide = current == 1 ? total_slides : current - 1 %>
-        <% next_slide = current == total_slides ? 1 : current + 1 %>
+      <% if total_slides > 1 %>
+        <% (1..total_slides).each do |current| %>
+          <% prev_slide = current == 1 ? total_slides : current - 1 %>
+          <% next_slide = current == total_slides ? 1 : current + 1 %>
 
-        <label for="slide<%= prev_slide %>" class="arrow arrow-prev prev-from-<%= current %>">‹</label>
-        <label for="slide<%= next_slide %>" class="arrow arrow-next next-from-<%= current %>">›</label>
+          <label for="slide<%= prev_slide %>" class="arrow arrow-prev prev-from-<%= current %>">‹</label>
+          <label for="slide<%= next_slide %>" class="arrow arrow-next next-from-<%= current %>">›</label>
+        <% end %>
       <% end %>
 
-      <!-- Navigation dots -->
       <div class="carousel-nav">
         <% data.about.fun_stuff.each_with_index do |item, index| %>
           <label for="slide<%= index + 1 %>" class="nav-dot" title="<%= item.title %>"></label>

@@ -1,4 +1,8 @@
-/* Created 06/27/2025 By Linus Xiong - creat carousel */
+/*
+  Created 06/27/2025 By Linus Xiong - creat carousel
+  Edited 06/28/2025 By Linus Xiong - Enhanced slide content readability and styling
+*/
+
 /* Carousel wrapper - contains all slides */
 .carousel-container {
     max-width: 1000px;
@@ -38,6 +42,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    transition: opacity 0.5s ease-in-out; /* Smooth transition for slide changes */
 }
 
 /* Radio inputs for slide selection - hidden but functional */
@@ -50,7 +55,11 @@
 .carousel input:nth-child(2):checked ~ .slides .slide:nth-child(2),
 .carousel input:nth-child(3):checked ~ .slides .slide:nth-child(3),
 .carousel input:nth-child(4):checked ~ .slides .slide:nth-child(4),
-.carousel input:nth-child(5):checked ~ .slides .slide:nth-child(5) {
+.carousel input:nth-child(5):checked ~ .slides .slide:nth-child(5),
+.carousel input:nth-child(6):checked ~ .slides .slide:nth-child(6),
+.carousel input:nth-child(7):checked ~ .slides .slide:nth-child(7),
+.carousel input:nth-child(8):checked ~ .slides .slide:nth-child(8),
+.carousel input:nth-child(9):checked ~ .slides .slide:nth-child(9) {
     opacity: 1;
     z-index: 10;
 }
@@ -69,6 +78,29 @@
     gap: 12px;
     margin-top: 30px;
 }
+
+/* Navigation dot styling */
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.carousel input:nth-child(1):checked ~ .carousel-nav .nav-dot:nth-child(1),
+.carousel input:nth-child(2):checked ~ .carousel-nav .nav-dot:nth-child(2),
+.carousel input:nth-child(3):checked ~ .carousel-nav .nav-dot:nth-child(3),
+.carousel input:nth-child(4):checked ~ .carousel-nav .nav-dot:nth-child(4),
+.carousel input:nth-child(5):checked ~ .carousel-nav .nav-dot:nth-child(5),
+.carousel input:nth-child(6):checked ~ .carousel-nav .nav-dot:nth-child(6),
+.carousel input:nth-child(7):checked ~ .carousel-nav .nav-dot:nth-child(7),
+.carousel input:nth-child(8):checked ~ .carousel-nav .nav-dot:nth-child(8),
+.carousel input:nth-child(9):checked ~ .carousel-nav .nav-dot:nth-child(9) {
+    background: rgba(255, 255, 255, 0.9);
+}
+
 
 /* Arrow navigation */
 .arrow {
@@ -131,69 +163,113 @@
     display: flex;
 }
 
-/* Auto-play animation keyframes - PURE CSS CAROUSEL */
-@keyframes autoSlide1 {
-    0%, 20% { opacity: 1; transform: translateX(0) scale(1); z-index: 10; }
-    25%, 100% { opacity: 0; transform: translateX(-100%) scale(0.9); z-index: 1; }
+.carousel input:nth-child(6):checked ~ .prev-from-6,
+.carousel input:nth-child(6):checked ~ .next-from-6 {
+    display: flex;
 }
 
-@keyframes autoSlide2 {
-    0%, 20% { opacity: 0; transform: translateX(100%) scale(0.9); z-index: 1; }
-    25%, 45% { opacity: 1; transform: translateX(0) scale(1); z-index: 10; }
-    50%, 100% { opacity: 0; transform: translateX(-100%) scale(0.9); z-index: 1; }
+.carousel input:nth-child(7):checked ~ .prev-from-7,
+.carousel input:nth-child(7):checked ~ .next-from-7 {
+    display: flex;
 }
 
-@keyframes autoSlide3 {
-    0%, 45% { opacity: 0; transform: translateX(100%) scale(0.9); z-index: 1; }
-    50%, 70% { opacity: 1; transform: translateX(0) scale(1); z-index: 10; }
-    75%, 100% { opacity: 0; transform: translateX(-100%) scale(0.9); z-index: 1; }
+.carousel input:nth-child(8):checked ~ .prev-from-8,
+.carousel input:nth-child(8):checked ~ .next-from-8 {
+    display: flex;
 }
 
-@keyframes autoSlide4 {
-    0%, 70% { opacity: 0; transform: translateX(100%) scale(0.9); z-index: 1; }
-    75%, 95% { opacity: 1; transform: translateX(0) scale(1); z-index: 10; }
-    100% { opacity: 0; transform: translateX(-100%) scale(0.9); z-index: 1; }
+.carousel input:nth-child(9):checked ~ .prev-from-9,
+.carousel input:nth-child(9):checked ~ .next-from-9 {
+    display: flex;
 }
 
-@keyframes autoSlide5 {
-    0% { opacity: 0; transform: translateX(100%) scale(0.9); z-index: 1; }
-    95%, 100% { opacity: 1; transform: translateX(0) scale(1); z-index: 10; }
+/* Slide content styling */
+.slide-content {
+    text-align: center;
+    padding: 40px;
+    border-radius: 12px;
+    /* Add a semi-transparent overlay to ensure text readability */
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    max-width: 80%;
 }
 
-/* Apply auto-play animations - comment out this section to disable auto-play */
-.carousel.auto-play .slide:nth-child(1) {
-    animation: autoSlide1 15s infinite;
+/*
+  Add specific classes to your slides in the HTML
+  to handle different background brightness.
+*/
+.slide.light-bg .slide-content {
+    background-color: rgba(255, 255, 255, 0.5);
 }
 
-.carousel.auto-play .slide:nth-child(2) {
-    animation: autoSlide2 15s infinite;
+.slide.light-bg .slide-title,
+.slide.light-bg .slide-subtitle {
+    color: #333; /* Dark text for light backgrounds */
+    text-shadow: 0 2px 4px rgba(255, 255, 255, 0.3);
 }
 
-.carousel.auto-play .slide:nth-child(3) {
-    animation: autoSlide3 15s infinite;
+.slide.light-bg .slide-link {
+    color: #000;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(0, 0, 0, 0.2);
 }
 
-.carousel.auto-play .slide:nth-child(4) {
-    animation: autoSlide4 15s infinite;
+.slide.light-bg .slide-link:hover {
+    background-color: rgba(255, 255, 255, 0.5);
 }
 
-.carousel.auto-play .slide:nth-child(5) {
-    animation: autoSlide5 15s infinite;
+
+.slide-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
 }
 
-/* Auto-play animation keyframes */
-@keyframes autoplay {
-    0%, 20% { opacity: 1; transform: translateX(0) scale(1); }
-    25%, 45% { opacity: 0; transform: translateX(-100%) scale(0.9); }
-    50%, 70% { opacity: 0; transform: translateX(100%) scale(0.9); }
-    75%, 95% { opacity: 0; transform: translateX(100%) scale(0.9); }
-    100% { opacity: 1; transform: translateX(0) scale(1); }
+.slide-subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
 }
+
+.slide-links {
+    margin-top: 20px;
+}
+
+.slide-link {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+}
+
+.slide-link:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
 
 /* Responsive design */
 @media (max-width: 768px) {
     .carousel {
         height: 300px;
+    }
+
+    .slide-title {
+        font-size: 2rem;
+    }
+
+    .slide-subtitle {
+        font-size: 1rem;
     }
 
     .arrow {
@@ -210,26 +286,3 @@
         right: 10px;
     }
 }
-
-/* Slide content styling */
-.slide-content {
-    text-align: center;
-    padding: 40px;
-}
-
-.slide-title {
-    color: var(--text-inverse);
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 16px;
-    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-}
-
-.slide-subtitle {
-    font-size: 1.2rem;
-    font-weight: 400;
-    opacity: 0.9;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-

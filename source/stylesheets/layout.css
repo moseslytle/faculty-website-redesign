@@ -1,6 +1,6 @@
 /* Created 06/23/2025 By Linus Xiong - add some share css */
 /* Edited 06/24/2025 By Moses Lytle - moved color pallette to this file and relocated to :root */
-
+/* Edited 06/27/2025 By Joshua Zhang - add global nav bar style */
 /* maple-mono-latin-400-normal */
 @font-face {
     font-family: 'Maple Mono';
@@ -103,4 +103,33 @@ body {
     flex-direction: column;
     align-items: center;
     display: flex;
+}
+
+.global-nav {
+    background-color: var(--surface-default);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.global-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0.75rem 1rem;
+}
+
+
+.global-nav a {
+  text-decoration: none;
+  color: var(--text-link);
+  transition: color 0.2s ease;
+}
+
+.global-nav a:hover {
+  color: var(--neutral);
+  text-decoration: none;
 }

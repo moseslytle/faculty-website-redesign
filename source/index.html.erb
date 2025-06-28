@@ -32,7 +32,7 @@ title: Eric Fosler-Lussier
     <div class="index-button-group">
       <% if data.index.links %>
         <% data.index.links.each do |key, link| %>
-          <a href="<%= link&.link %>" hover-text="<%= link&.text %>" target="_blank">
+          <a href="<%= link&.link %>" data-tooltip="<%= link&.text %>" class="tooltip-top tooltip" target="_blank">
             <i class="<%= link&.icon %>"></i>
           </a>
         <% end %>

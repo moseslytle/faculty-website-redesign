@@ -5,6 +5,7 @@
   color: var(--text-primary);
   background-color: var(--bg-default);
   padding: 1rem 0;
+  width: 100%;
 }
 
 .teaching-container > h2 {

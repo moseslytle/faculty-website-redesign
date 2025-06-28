@@ -14,17 +14,19 @@
 <div class="research-tabs-container">
   <!-- Radio buttons used as tab selectors -->
   <input type="radio" name="tabs" id="tab-intro" checked>
-  <label for="tab-intro">Intro &amp; Joining Lab</label>
-
   <input type="radio" name="tabs" id="tab-papers">
-  <label for="tab-papers">Selected Papers (with commentary)</label>
-
   <input type="radio" name="tabs" id="tab-pubs">
-  <label for="tab-pubs">All Publications</label>
+
+  <!-- Keeping tab labels horizontal. -->
+  <div class="research-tab-labels">
+    <label for="tab-intro">Intro & Joining Lab</label>
+    <label for="tab-papers">Selected Papers</label>
+    <label for="tab-pubs">All Publications</label>
+  </div>
 
   <!-- Introduction & Joining Lab information -->
   <section>
-    <div class="content-section" id="intro-section">
+    <div class="content-section fadeIn" id="intro-section">
       <h2><%= intro_section.label %></h2>
       <p><%= intro_section.content.html_safe %></p>
 
@@ -33,7 +35,7 @@
     </div>
   
     <!-- Selected Papers information -->
-    <div class="content-section" id="selected-papers">
+    <div class="content-section fadeIn" id="selected-papers">
      <h2><%= papers_section.label %></h2>
     
      <!-- List each paper with Authors and Conference bolded -->
@@ -67,7 +69,7 @@
     </div>
 
     <!-- All Publications information -->
-    <div class="content-section" id="all-publications">
+    <div class="content-section fadeIn" id="all-publications">
       <h2>All Publications</h2>
 
       <!-- Use bibtex_helper functions to group entries by year, then bullet list each entry. -->

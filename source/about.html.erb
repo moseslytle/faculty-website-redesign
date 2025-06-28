@@ -2,10 +2,14 @@
 <!-- Edited 6/23/2025 by Moses Lytle, Added typewriter effect support for each section of the about page -->
 <!-- Edited 6/24/2025 by Moses Lytle, refactored to use layout.erb -->  
 <!-- Edited 6/27/2025 by Moses Lytle,  Added support for activities and appointments with links-->
+<!-- Edited 6/27/2025 by Moses Lytle,  Added final layout for page-->
+
 <main>
-    <h1><%= data.about.name %></h1>
-    <h2><%= data.about.title %></h2>
-    <hr>
+  <div style="text-align: center; margin: 2rem 0;">
+    <h1 style="margin-bottom: 0.5rem;"><%= data.about.name %></h1>
+    <h2 style="margin-top: 0; font-weight: normal; font-size: 1.2rem;"><%= data.about.title %></h2>
+    <hr style="margin: 1.5rem auto; max-width: 400px;">
+  </div>
     <!-- Radio buttons (hidden) -->
     <% data.about.typewriter_sections.each_with_index do |section, index| %>
         <input

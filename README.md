@@ -264,6 +264,66 @@ The foundational page structure for each page will also be created. Each team me
 
 
 
-# Sprint #2
+# Sprint #2 – CSS Component Library and Theme Setup
+
+### Sprint Goal
+
+The goal of Sprint 2 was to start building a shared CSS component library so we could keep everything consistent across all pages. This includes stuff such as background, layout containers, hover effects, and general spacing.
+
+We also started applying the new global styles to the pages we built in Sprint 1.
+
+### Detailed Functionality
+
+- Set up a main CSS file with shared styles and variables (like colors, spacing, etc.)
+- Made reusable classes for animations, layout (flex/grid), and text styling
+- Added hover effects for links, buttons, and cards
+- Pages started using only these shared styles to keep things clean
+- Everything passes W3C validation
+
+### Team Member Work Allocation
+
+- **Moses**
+  - Build the base component library with hover and background classes
+  - Make the global background
+  - Apply all components and animations to others where needed
+
+- **Linus**
+  - Create tooltips and carousel
+  - Apply the fun stuff material to the carousel
+  - Create student page using tooltip animation
+    
+- **Paulina**
+  - Updated research and publication layout using new grid/flex styles
+  - Add container to global layout
+  - Font fix
+  
+
+- **Joshua**
+  - Updated teaching and footer pages to use new theme styles
+  - Make the flip animation for teaching section 
+  - Make sitie navigable with nav bar
+
+### Deliverables for Sprint 2
+
+- **Moses**
+  - Made the base component library with hover and background 
+  - Created the global background style used across all pages
+  - Added and applied animations and component classes to other pages where needed
+
+- **Linus**
+  - Finished tooltip and carousel components
+  - Connected the fun stuff content to the carousel for display
+  - Built and styled the student page with tooltip animations
+
+- **Paulina**
+  - Added containers to the global layout for more consistent structure
+  - Updated layout of `research.html` using shared grid and flex classes
+  - Fixed font issues so styles matched across pages
+
+- **Joshua**
+  - Updated `teaching.html` and `footer` to use theme styles
+  - Created flip animation effect used in the teaching section
+  - Made sure nav bar works correctly and all pages are linked
+
 
 # Continue sprints ...

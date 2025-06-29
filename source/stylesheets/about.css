@@ -2,13 +2,18 @@
 /* Edited 6/23/2025 by Moses Lytle - added basic typewriter effect for the about section */
 /* Edited 6/24/2025 by Moses Lytle - added comment */
 /* Edited 6/25 2025 by Moses Lytle - Added support for professional Activities */
+/* Edited 6/27/2025 by Moses Lytle,  Added final layout for page */
+
 
 /* Layout for tab buttons */
 .about-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
+  margin-top: 1.5rem;
   margin-bottom: 1.5rem;
+  justify-content: center;
+
 }
 
 /* Style for each button */
@@ -28,6 +33,7 @@
 
 /* Hide all content sections by default */
 .section-content {
+  position: absolute;
   display: none;
 }
 
@@ -53,6 +59,7 @@
   border-right: 2px solid transparent;
   animation: typing 2s steps(var(--steps)) forwards;
   animation-delay: var(--delay);
+
 }
 
 /* Cursor effect */

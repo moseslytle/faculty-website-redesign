@@ -1,67 +1,18 @@
----
-title: About
----
-
 <!-- Created 6/23/2025 by Moses Lytle, Initial html page that contains information from Bio and Appointments section -->
 <!-- Edited 6/23/2025 by Moses Lytle, Added typewriter effect support for each section of the about page -->
-<!-- Edited 6/24/2025 by Moses Lytle, refactored to use layout.erb -->
+<!-- Edited 6/24/2025 by Moses Lytle, refactored to use layout.erb -->  
+<!-- Edited 6/27/2025 by Moses Lytle,  Added support for activities and appointments with links-->
+<!-- Edited 6/27/2025 by Moses Lytle,  Added final layout for page-->
+<!-- Edited 6/28/2025 by Moses Lytle,  Added hover effects for links and buttons -->
+
 <main>
-  <div class="carousel-container">
-    <div class="carousel">
-      <% data.about.fun_stuff.each_with_index do |_, index| %>
-        <input type="radio" name="carousel" id="slide<%= index + 1 %>" <%= 'checked' if index == 0 %> />
-      <% end %>
-
-      <div class="slides">
-        <% data.about.fun_stuff.each_with_index do |item, index| %>
-          <%
-            slide_class = item.background_type == 'light' ? 'slide light-bg' : 'slide'
-          %>
-          <div class="<%= slide_class %>" style="background-image: url('<%= item.image || 'https://images.unsplash.com/photo-1592636120953-3d2b28ebfd69?w=800&h=400&fit=crop' %>');">
-            <div class="slide-content">
-              <div class="slide-title"><%= item.title %></div>
-              <div class="slide-subtitle"><%= item.description %></div>
-
-              <% if item.link || item.links %>
-                <div class="slide-links">
-                  <% if item.link %>
-                    <a href="<%= item.link %>" target="_blank" class="slide-link">View Project</a>
-                  <% end %>
-
-                  <% if item.links %>
-                    <% item.links.each do |link| %>
-                      <a href="<%= link.url %>" target="_blank" class="slide-link"><%= link.text %></a>
-                    <% end %>
-                  <% end %>
-                </div>
-              <% end %>
-            </div>
-          </div>
-        <% end %>
-      </div>
-
-      <% total_slides = data.about.fun_stuff.length %>
-      <% if total_slides > 1 %>
-        <% (1..total_slides).each do |current| %>
-          <% prev_slide = current == 1 ? total_slides : current - 1 %>
-          <% next_slide = current == total_slides ? 1 : current + 1 %>
-
-          <label for="slide<%= prev_slide %>" class="arrow arrow-prev prev-from-<%= current %>">‹</label>
-          <label for="slide<%= next_slide %>" class="arrow arrow-next next-from-<%= current %>">›</label>
-        <% end %>
-      <% end %>
-
-      <div class="carousel-nav">
-        <% data.about.fun_stuff.each_with_index do |item, index| %>
-          <label for="slide<%= index + 1 %>" class="nav-dot" title="<%= item.title %>"></label>
-        <% end %>
-      </div>
-    </div>
+  <div class ="adaptive-container">
+    <h1 style="margin-bottom: 0.5rem;"><%= data.about.name %></h1>
+    <h2 style="margin-top: 0; font-weight: normal; font-size: 1.2rem;"><%= data.about.title %></h2>
   </div>
+  <hr style="margin: 1.5rem auto; max-width: 400px;">
 
-    <h1><%= data.about.name %></h1>
-    <h2><%= data.about.title %></h2>
-    <hr>
+  
     <!-- Radio buttons (hidden) -->
     <% data.about.typewriter_sections.each_with_index do |section, index| %>
         <input
@@ -75,7 +26,7 @@ title: About
     <!-- Tab labels -->
     <div class="about-tabs">
         <% data.about.typewriter_sections.each do |section| %>
-            <label class="tab-button" for="tab-<%= section.id %>">
+            <label class="tab-button hover-smooth-lift" for="tab-<%= section.id %>">
                 <%= section.label %>
             </label>
         <% end %>
@@ -85,12 +36,27 @@ title: About
         <% data.about.typewriter_sections.each do |section| %>
             <div class="section-content" id="content-<%= section.id %>">
                 <% section.lines.each_with_index do |line, index| %>
-                    <p
-                        class="typewriter cursor"
-                        style="--steps: <%= line.length + 8 %>; --delay: <%= index * 2 %>s; --blink-delay: <%= index * 2 + 2 %>s;"
-                    >
-                        <%= line %>
-                    </p>
+                    <% if line.is_a?(Hash) %>
+                        <% text = line[:title] || "" %>
+                        <% link = line[:link] || "" %>
+                        <p
+                            class="typewriter cursor"
+                            style="--steps: <%= text.length + 8 %>; --delay: <%= index * 2 %>s; --blink-delay: <%= index * 2 + 2 %>s;"
+                        >
+                            <% if link.empty? %>
+                                <%= text %>
+                            <% else %>
+                                <a href="<%= link %>"class="hover-smooth-fade" target="_blank"><%= text %></a>
+                            <% end %>
+                        </p>
+                    <% else %>
+                        <p
+                            class="typewriter cursor"
+                            style="--steps: <%= line.length + 8 %>; --delay: <%= index * 2 %>s; --blink-delay: <%= index * 2 + 2 %>s;"
+                        >
+                            <%= line %>
+                        </p>
+                    <% end %>
                 <% end %>
             </div>
         <% end %>

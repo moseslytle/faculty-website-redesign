@@ -1,5 +1,7 @@
 # Created 06/23/2025 by Paulina Salazar - saved the information from the Research and Publications to the YAML file.
 # Edited 06/26/2025 by Paulina Salazar - rewrote part of Joining the Lab to show hidden section in site.
+# Edited 06/28/2025 by MOses Lytle  -Animated link hover added.
+# Edited 06/28/2025 by Paulina Salazar - edited content in sub_section to validate code.
 
 id: "main-research"
 
@@ -12,7 +14,7 @@ research_sections:
      to follow-on work so that the reader can see the trajectories of the different research lines.
      
      My group's current research covers a number of topics in speech and natural language processing. 
-     The overall goal of <a href="http://www.cse.ohio-state.edu/slate">my lab</a>'s research is to find meaningful ways to integrate acoustic, phonetic, lexical, 
+     The overall goal of <a class = "hover-smooth-underline" href="http://www.cse.ohio-state.edu/slate">my lab</a>'s research is to find meaningful ways to integrate acoustic, phonetic, lexical, 
      and other linguistic insights into the speech recognition process through a combination of statistical 
      modeling and data/error analysis. My goal is to train students to be flexible, independent thinkers who 
      can apply statistical techniques to a range of language-related problems.
@@ -21,52 +23,60 @@ research_sections:
     - id: "join-lab"
       label: "Joining the lab"
       content: |
-       The <a href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
+       The <a class = "hover-smooth-underline" href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
        mixing aspects of machine learning with speech and language processing.
        
        If you are not an OSU student, but want to apply: see my note on the application process to OSU. If you are  current OSU student: 
-        <details style="display:inline;">
-          <summary>see the once you are at OSU section of my note. </summary>
+       <details style="display:inline;">
+        <summary>see the once you are at OSU section of my note. </summary>
+
           <p>
-          <br>
           <strong>If you are applying to Ohio State</strong><br>
            I apologize that I usually cannot give personalized responses to students who contact me about joining the lab, particularly those
            students applying to Ohio State who have not matriculated. You may feel free to contact me as I will be glad know that you are interested, 
            but you are likely to receive a form letter in response.
          </p>
+
          <p>
-           <a href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
+           <a class = "hover-smooth-underline" href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
            Please note the application deadlines, particularly for fellowships.
          </p>
-         <br>
+
          <p>
            <strong>On the application process:</strong> complete application files are reviewed by a department-level committee before they are passed to the research areas;
            I  only see files that have made it through the department-level committee. There is a place on the form to indicate that you have contacted me which will help with routing. 
            However, the strongest case you can make is by making a strong, focused statement of purpose; this is read by multiple faculty members as we make recommendations for admission and funding.
            The admissions process takes several months. Research areas don't see folders until well into the new year (late January/early February).
          </p>
-         <br>
+
          <p>
            <strong> On funding:</strong> the department uses three sources of funding to help graduate students. Not all students are admitted with funding, unfortunately: we just don't have enough
            resources for everyone. Strong students are placed in a competition for university-level fellowship funding, which usually covers the first year.  The department also makes some offers with 
            Teaching Assistant (TA funding),  but these resources vary from year to year. Note that professors (like me) don't have the authority to make fellowship or TA offers. Professors do often have
             Research Assistantship positions (RA); these positions are often funded by using external research grants. However, I do not usually offer funding to incoming students; see the next section for details.
          </p>
-         <br>
+
          <p>
             <strong>If you are already admitted to/attending Ohio State</strong><br>
             Congratulations! We're glad to have you here. <br> As mentioned above, I rarely fund first year students in their first term at OSU. This is in part because the external funds available for RAships
             varies over time and I need to fund student currently in the lab first, and because I like to get to know students and their abilities before putting them into the main line of research.
             Students also have quite a large coursework committment in their first year;  managing that first term can be a challenge for some. It's also important for the student to know that they match my 
-            advising style. <br> The typical path for grad students to get to know me is to take one of the project-based courses and do well in that: <br>
-              <ul>
-                <li> CSE 5522: Advanced Artificial Intelligence
-                <li> CSE 5525: Foundations of Speech and Language Processing
-                <li> CSE 5539: Advanced Studies in Artificial Intelligence
-              </ul>
-            <br> Students who want to learn more about the area but get closed out of classes might want to enroll for 1 credit of my section of CSE 6539 (typically meets Monday @ 9:10). Students enrolling for credit will be
+            advising style. 
+         </p> 
+         <p>
+           The typical path for grad students to get to know me is to take one of the project-based courses and do well in that:
+         </p>
+
+          <ul>
+            <li> CSE 5522: Advanced Artificial Intelligence</li>
+            <li> CSE 5525: Foundations of Speech and Language Processing</li>
+            <li> CSE 5539: Advanced Studies in Artificial Intelligence</li>
+          </ul>
+
+          <p>
+            Students who want to learn more about the area but get closed out of classes might want to enroll for 1 credit of my section of CSE 6539 (typically meets Monday @ 9:10). Students enrolling for credit will be
             expected to be active participants and contribute to the presentation of papers in the literature.
-          </p>
+         </p>
         </details>
 
   - id: "papers"
@@ -150,13 +160,13 @@ research_sections:
         Best Student Paper Award, Interspeech 2012
          
         This paper takes a slightly different approach to articulatory modeling than the Prabhavalkar work described above, starting 
-        from a <a href="https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
+        from a <a class = "hover-smooth-underline" href="https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
         as discriminatively trains, a weighted finite state transducer (WFST) representation for the articulatory feature-based model 
         of pronunciation. We use the conditional independence assumptions imposed by the DBN to efficiently convert it into a sequence 
         of WFSTs (factor FSTs) which, when composed, yield the same model as the DBN. We then introduce a linear model of the arc 
         weights of the factor FSTs and discriminatively learn its weights using the averaged perceptron algorithm. We demonstrate the 
         approach using a lexical access task in which we recognize a word given its surface realization. This work subsequently led to 
-        <a href="http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html">discriminative training approaches for factorized WFSTs</a> 
+        <a class = "hover-smooth-underline"href="http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html">discriminative training approaches for factorized WFSTs</a> 
         that can be used even in standard WFST-based ASR systems.
 
         See also:
@@ -281,7 +291,7 @@ research_sections:
         This paper details a model which can selectively pay attention to some phonological information and ignore other information using a discriminative model 
         known as Conditional Random Fields (CRFs).  While CRFs had been used in a few studies prior to this work, the contribution of this paper was to examine their 
         utility as feature combiners, combining posterior estimates of phone classes and phonological feature classes to improve TIMIT phone recognition.  We have 
-        continued this line of research since this paper, moving towards the first CRF-based <a href="http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html">word recognition</a> 
+        continued this line of research since this paper, moving towards the first CRF-based <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html">word recognition</a> 
         experiments ever done.
 
         See also:
@@ -309,8 +319,8 @@ research_sections:
         However, a slightly different way of thinking about variation is to consider the variation in patterns of errors made by a speech recognizer due to many factors 
         (for example, errors due to inherent speech variation, errors caused by poor acoustic/lexical models, or search errors).  This paper focuses on methods to predict 
         errors made by speech recognition systems, even when we only have a text transcript (i.e., no audio); the proposed framework is flexible enough to 
-        <a href="http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html">allow for different prediction models</a> to characterize system performance. The impact of this technology 
-        has allowed us and others to train <a href="http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html">discriminative language models</a> that directly optimize system error rate 
+        <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html">allow for different prediction models</a> to characterize system performance. The impact of this technology 
+        has allowed us and others to train <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html">discriminative language models</a> that directly optimize system error rate 
         (rather than data likelihood) using a large amount of textual data.
 
         See also:

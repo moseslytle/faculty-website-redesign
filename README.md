@@ -1,11 +1,78 @@
 # Project-4-Ruby-No-Fails
 
 # Description
+This website is a static academic homepage for Professor Eric Fosler-Lussier, built using the Middleman framework and styled with custom CSS. It features dynamic content rendered from YAML files, including research publications, teaching materials, student affiliations, and an interactive "About" section. The site is functional, visually polished, and demonstrates structured HTML, embedded Ruby, and advanced CSS techniques.
+
+### Instructions for the Grader
+
+To run the website locally:
+
+1. Open a terminal and navigate to the project directory.
+2. Install required dependencies:
+  *bundle install*
+3. Start the local server:
+4. Open a browser and visit:
+http://localhost:XXXX
+
 
 # Managers
-Overall Project Manager: Moses S. Lytle
+Overall Project Manager: Joshua Zhang
 
-Meeting Manager: Joshua Zhang
+Meeting Manager: Moses S. Lytle
+
+## A THOROUGH list of content covered in the lecture material on HTML that can be found in the team's final solution
+
+_Example topics: HTML elements (tags), CSS selector syntax, etc._
+
+---
+
+### Paulina Salazar:
+`<section>`, `<article>`, `<input>`, `<label>`, `<div>`, `<strong>`, `<h2>`, `<h3>`, `<ul>`, `<li>`, `<link>`, `<p>`, radio buttons, class selectors, pseudo-classes, classes, child selectors, attribute selectors, adjacent sibling selectors, general sibling selector, multiple selector (`,`), class attribute, id attribute, borders, margins, padding, font color
+
+---
+
+### Joshua Zhang:
+Structural tags: `<section>`, `<article>`, `<div>`, `<body>` for layout. `<h2>`, `<h5>`, `<h6>`, `<p>` for heading and inbox texts and subtitles. `<ul>`, `<li>`, `<nav>`, `<a>`, `<footer>` for lists and navigation and footer. Images were inserted using `<img>` image link to prof’s git repo. Embedded Ruby tags `<% %>` for logic and `<%= %>` for output. For CSS use pseudo-classes like `:hover` to add interactive effects, have global consistent borders, padding, margins, font size, font color. Display like flex and grid. Use plain CSS to implement interact and flip effect.
+
+---
+
+### Moses Lytle:
+Tags like `<main>`, `<header>`, `<footer>`, `<div>`, `<label>`, `<input>`, `<p>`, `<a>`, `<h1>`, `<h2>` for layout and structure. Used `<input type="radio">` for tab functionality and embedded Ruby (`<% %>`, `<%= %>`) for dynamic content. CSS features include class selectors, pseudo-classes like `:hover`, custom properties (`--var`), descendant selectors, child selectors, and general sibling selectors. Spacing with margin and padding, font sizing with `clamp()`, and animations in CSS. Used inline styles for dynamic delay effects and interactive typewriter animation. All code passed W3C validation.
+
+---
+
+### Linus Xiong:
+Used HTML elements including `<div>`, `<img>`, `<h1>`, `<p>`, `<a>`, `<label>`, and `<input type="radio">` for layout, profile cards, and carousel functionality. Utilized embedded Ruby tags `<% %>` and `<%= %>` for dynamic content rendering. Applied CSS class selectors, pseudo-classes like `:hover`, attribute selectors, and keyframe animations. Implemented flexbox and grid layouts for alignment. Styled tooltips using `::after` pseudo-elements and transitions. Applied hover effects, dynamic tooltips, and animated floating name tags using `@keyframes`, `transform`, and `animation-delay`. Used custom color classes and media-friendly responsive styling.
+
+---
+
+## For each team member, state the specific contributions TO THE FINAL SUBMISSION  
+_Note: if a team member worked on code that did not make it into the final solution then DO NOT include this in the README._
+
+---
+
+### Paulina Salazar:
+Implemented `research.html.erb`, `bibtex_helper.rb`, `research.css`, `load_animate.css`, `adaptive_container.css`, `publications.bib` and wrote `research.yml`.
+
+---
+
+### Joshua Zhang:
+Implemented the entire `teaching.yml`, `teaching.html` to store and display all the information in the professor’s teaching page, use grid and card to organize and display the element. Implement the header (nav bar) and in the global layout file. Implement the whole `teaching.css` file for teaching page related elements including grid and card, font color consistent with the global. Implement the whole `flip.css` for card flip effect to display course resources on the page. Change the `layout.css` for global font, header and footer.
+
+---
+
+### Moses Lytle:
+Designed and implemented the entire `about.erb` page, as well as custom tabbed content with `<input>`, `<label>`, and `<div>` elements. Wrote CSS for the tab interface using advanced selectors (e.g., general sibling selectors). Implemented animated typewriter and blinking cursor effects with custom properties and keyframes. Used YAML data via Embedded Ruby (`<% %>` and `<%= %>`) enabled support for clickable external links. Added consistent spacing, hover animations, and final layout styling. Checked full page responsiveness and final visual polish.
+
+---
+
+### Linus:
+Implemented `index.html.erb`, `students.html.erb`, `index.css`, `students.css`, and `tooltip.css`, `carousel.css`. Created the animated student name-tag "word cloud" using categorized student data and dynamic tooltip info. Built a custom image carousel using radio inputs, arrows, and slide transitions for the homepage. Added tooltip behavior for links and profile icons. Designed layout for professor’s contact and profile sections. Used ERB templating for dynamic rendering of YAML data. Ensured visual consistency using flexbox and animations, and styled interactive UI with hover transitions and delay-based keyframes.
+
+
+
+
+
 # Site Map
 ![Demo Preview](https://i.imgur.com/u4nwmzv.png)
 
@@ -325,5 +392,78 @@ We also started applying the new global styles to the pages we built in Sprint 1
   - Created flip animation effect used in the teaching section
   - Made sure nav bar works correctly and all pages are linked
 
+# Sprint #3 – Project Setup
 
-# Continue sprints ...
+
+### Sprint Goal
+
+
+The goal of Sprint 3 is to apply and organize the global style ,adding header and footer, making sure each page has a consistence style. Organize the stylesheet into on folder under theme for easy import and terse code. Run through all the html to validate the html page, css file to check the style application. Adding image carousel for displaying fun facts. 
+
+
+### Detailed Functionality
+
+
+- Refined the flip card function to deal with the the overlap problem
+- Refactor all the style sheet in to one theme folder
+- Adding header and footer in the layout
+- Adding image carousel for displaying fun facts. 
+
+
+### Team Member Work Allocation
+
+
+- **Moses**
+  - Collect data from the About section.
+  - Create corresponding YAML and populate fields on `about.html`.
+  - Set up basic layout and functionality instructions for `about.html`.
+
+
+- **Linus**
+  - Collect student and fun stuff and professor contact data into YAML files.
+  - Build `index.html.erb` and `student.html.erb` 
+  - Implement `footer`.
+  - Adding the image carousel component
+
+
+- **Paulina**
+  - fixed font in containers
+- validated code, implemented fonts for tabs and sections
+- implemented fade-in animation and adaptive containers
+
+
+- **Joshua**
+  - Refactor the teaching page to deal with the overlay
+  - Implement the header
+ - Refactor the footer to match the html page. 
+
+
+### Deliverables for Sprint 3
+
+
+- **Moses**
+  - Functional `about.html` page displaying YAML data.
+  - Initial functionality for user interactions.
+  - Skeleton ready for next sprint.
+
+
+- **Linus**
+  - Working `index.html.erb` and `student.html.erb` page with structure.
+  - YAML-formatted student, fun stuff, professor contact data displayed dynamically.
+  - Completed `footer`.
+  - Completed image carousel component
+
+
+- **Joshua**
+  - Full functioned teaching page with hover to flip card.
+ - A nav bar as header
+- Refactor the footer to match the html page
+
+
+- **Paulina**
+  - fixed font in containers
+- validated code, implemented fonts for tabs and sections
+- implemented fade-in animation and adaptive containers
+
+
+

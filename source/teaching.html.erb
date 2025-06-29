@@ -5,6 +5,7 @@ title: Teaching
 <!--Edited 06/27/2025 By Joshua Zhang, fix the bug for partially displayed image -->
 <!--Edited 06/27/2025 By Joshua Zhang, added flipped effect and fix the bug of card overlapping -->
 <!-- This page display teaching courses and outcomes as cards-->
+<!-- Edited 06/28/2025 By Moses Lytle, added hover effects for links and buttons -->
 
 <div class="teaching-container">
   <h2>Courses taught at Ohio State University</h2>
@@ -20,7 +21,7 @@ title: Teaching
             Last taught: <%= course.last_taught %>
           </div>
           <% if course.syllabus.present? %>
-            <a href="<%= course.syllabus %>" class="teaching-card-link">
+            <a class = "hover-smooth-underline" href="<%= course.syllabus %>" class="teaching-card-link">
               Syllabus
             </a>
           <% end %>
@@ -55,7 +56,7 @@ title: Teaching
               <% if resource.description %>
                 <p class="mt-2"><%= resource.description %></p>
               <% end %>
-              <a href="<%= resource.link %>" class="teaching-card-link">
+              <a class = "hover-smooth-underline" href="<%= resource.link %>" class="teaching-card-link">
                 Link
               </a>
             </div>

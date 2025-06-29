@@ -1,6 +1,7 @@
 <!--Edited 06/23/2025 By Linus Xiong - add font file and icon webfont-->
 <!--Edited 06/27/2025 By Joshua Zhang, add global navigation bar -->
 <!--Edited 06/27/2025 by Paulina Salazar - added fadeIn animation and adaptive-containers. -->
+<!--Edited 06/28/2025 by Moses Lytle - added global background. -->
 
 <!doctype html>
 <html>
@@ -18,7 +19,8 @@
     <%= stylesheet_link_tag "layout", "index", "teaching", "about", "students" %>
     <%= import_stylesheets_from_directory('theme') %>
   </head>
-  <body class="fadeIn">
+  <div class ="fadeIn">
+  <body class="backdrop-lux-gradient">
     <nav class="global-nav">
       <ul>
         <li><a href="<%= url_for("/") %>">Home</a></li>
@@ -32,4 +34,5 @@
     <%= yield %>
     </div>
   </body>
+  </div>
 </html>

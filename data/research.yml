@@ -1,5 +1,6 @@
 # Created 06/23/2025 by Paulina Salazar - saved the information from the Research and Publications to the YAML file.
 # Edited 06/26/2025 by Paulina Salazar - rewrote part of Joining the Lab to show hidden section in site.
+# Edited 06/28/2025 by MOses Lytle  -Animated link hover added.
 
 id: "main-research"
 
@@ -12,7 +13,7 @@ research_sections:
      to follow-on work so that the reader can see the trajectories of the different research lines.
      
      My group's current research covers a number of topics in speech and natural language processing. 
-     The overall goal of <a href="http://www.cse.ohio-state.edu/slate">my lab</a>'s research is to find meaningful ways to integrate acoustic, phonetic, lexical, 
+     The overall goal of <a class = "hover-smooth-underline" href="http://www.cse.ohio-state.edu/slate">my lab</a>'s research is to find meaningful ways to integrate acoustic, phonetic, lexical, 
      and other linguistic insights into the speech recognition process through a combination of statistical 
      modeling and data/error analysis. My goal is to train students to be flexible, independent thinkers who 
      can apply statistical techniques to a range of language-related problems.
@@ -21,7 +22,7 @@ research_sections:
     - id: "join-lab"
       label: "Joining the lab"
       content: |
-       The <a href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
+       The <a class = "hover-smooth-underline" href="http://www.cse.ohio-state.edu/slate">Speech and Language Technologies Laboratory</a> is a group of dynamic researchers who are interested in
        mixing aspects of machine learning with speech and language processing.
        
        If you are not an OSU student, but want to apply: see my note on the application process to OSU. If you are  current OSU student: 
@@ -35,7 +36,7 @@ research_sections:
            but you are likely to receive a form letter in response.
          </p>
          <p>
-           <a href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
+           <a class = "hover-smooth-underline" href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
            Please note the application deadlines, particularly for fellowships.
          </p>
          <br>
@@ -150,13 +151,13 @@ research_sections:
         Best Student Paper Award, Interspeech 2012
          
         This paper takes a slightly different approach to articulatory modeling than the Prabhavalkar work described above, starting 
-        from a <a href="https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
+        from a <a class = "hover-smooth-underline" href="https://efosler.github.io/papers/jyothi_etal_ICASSP2011.pdf">previous Dynamic Bayesian Network (DBN) approach</a> and efficiently derives, as well 
         as discriminatively trains, a weighted finite state transducer (WFST) representation for the articulatory feature-based model 
         of pronunciation. We use the conditional independence assumptions imposed by the DBN to efficiently convert it into a sequence 
         of WFSTs (factor FSTs) which, when composed, yield the same model as the DBN. We then introduce a linear model of the arc 
         weights of the factor FSTs and discriminatively learn its weights using the averaged perceptron algorithm. We demonstrate the 
         approach using a lexical access task in which we recognize a word given its surface realization. This work subsequently led to 
-        <a href="http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html">discriminative training approaches for factorized WFSTs</a> 
+        <a class = "hover-smooth-underline"href="http://www.isca-speech.org/archive/interspeech_2013/i13_1961.html">discriminative training approaches for factorized WFSTs</a> 
         that can be used even in standard WFST-based ASR systems.
 
         See also:
@@ -281,7 +282,7 @@ research_sections:
         This paper details a model which can selectively pay attention to some phonological information and ignore other information using a discriminative model 
         known as Conditional Random Fields (CRFs).  While CRFs had been used in a few studies prior to this work, the contribution of this paper was to examine their 
         utility as feature combiners, combining posterior estimates of phone classes and phonological feature classes to improve TIMIT phone recognition.  We have 
-        continued this line of research since this paper, moving towards the first CRF-based <a href="http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html">word recognition</a> 
+        continued this line of research since this paper, moving towards the first CRF-based <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2009/i09_3063.html">word recognition</a> 
         experiments ever done.
 
         See also:
@@ -309,8 +310,8 @@ research_sections:
         However, a slightly different way of thinking about variation is to consider the variation in patterns of errors made by a speech recognizer due to many factors 
         (for example, errors due to inherent speech variation, errors caused by poor acoustic/lexical models, or search errors).  This paper focuses on methods to predict 
         errors made by speech recognition systems, even when we only have a text transcript (i.e., no audio); the proposed framework is flexible enough to 
-        <a href="http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html">allow for different prediction models</a> to characterize system performance. The impact of this technology 
-        has allowed us and others to train <a href="http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html">discriminative language models</a> that directly optimize system error rate 
+        <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2009/i09_1211.html">allow for different prediction models</a> to characterize system performance. The impact of this technology 
+        has allowed us and others to train <a class = "hover-smooth-underline" href="http://www.isca-speech.org/archive/interspeech_2010/i10_1049.html">discriminative language models</a> that directly optimize system error rate 
         (rather than data likelihood) using a large amount of textual data.
 
         See also:

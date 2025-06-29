@@ -455,15 +455,15 @@ The goal of Sprint 3 is to apply and organize the global style ,adding header an
 
 
 - **Joshua**
-  - Full functioned teaching page with hover to flip card.
+ - Full functioned teaching page with hover to flip card.
  - A nav bar as header
-- Refactor the footer to match the html page
+ - Refactor the footer to match the html page
 
 
 - **Paulina**
-  - fixed font in containers
-- validated code, implemented fonts for tabs and sections
-- implemented fade-in animation and adaptive containers
+ - fixed font in containers
+ - validated code, implemented fonts for tabs and sections
+ - implemented fade-in animation and adaptive containers
 
 
 

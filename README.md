@@ -62,7 +62,8 @@ Implemented the entire `teaching.yml`, `teaching.html` to store and display all 
 ---
 
 ### Moses Lytle:
-Designed and implemented the entire `about.erb` page, as well as custom tabbed content with `<input>`, `<label>`, and `<div>` elements. Wrote CSS for the tab interface using advanced selectors (e.g., general sibling selectors). Implemented animated typewriter and blinking cursor effects with custom properties and keyframes. Used YAML data via Embedded Ruby (`<% %>` and `<%= %>`) enabled support for clickable external links. Added consistent spacing, hover animations, and final layout styling. Checked full page responsiveness and final visual polish.
+Designed and implemented the entire `about.html.erb` page, as well as custom tabbed content with `<input>`, `<label>`, and `<div>` elements. Wrote CSS ( `backdrop.css`, `hover.css`, `index.css`)  for the tab interface using advanced selectors (e.g., general sibling selectors). Implemented animated typewriter and blinking cursor effects with custom properties and keyframes. Used YAML data (`about.yml`) via Embedded Ruby (`<% %>` and `<%= %>`) enabled support for clickable external links. Added consistent spacing, hover animations, and final layout styling. Checked full page responsiveness and final visual polish.
+
 
 ---
 

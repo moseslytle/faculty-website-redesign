@@ -4,6 +4,7 @@ title: Teaching
 <!--Created 06/24/2025 By Joshua Zhang -->
 <!--Edited 06/27/2025 By Joshua Zhang, fix the bug for partially displayed image -->
 <!--Edited 06/27/2025 By Joshua Zhang, added flipped effect and fix the bug of card overlapping -->
+<!--Edited 06/27/2025 By Joshua Zhang, refactor the code for the css changing -->
 <!-- This page display teaching courses and outcomes as cards-->
 <!-- Edited 06/28/2025 By Moses Lytle, added hover effects for links and buttons -->
 
@@ -13,11 +14,11 @@ title: Teaching
   <!-- List for all the courses taught -->
   <div class="teaching-classes" id="classes">
     <% data.teaching.courses.each do |course| %>
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title"><%= course.title %></h5>
-          <h6 class="card-subtitle"><%= course.code %></h6>
-          <div class="text-muted">
+      <div class="teaching-card">
+        <div class="teaching-card-body">
+          <h5 class="teaching-card-title"><%= course.title %></h5>
+          <h6 class="teaching-card-subtitle"><%= course.code %></h6>
+          <div class="teaching-card-text-muted">
             Last taught: <%= course.last_taught %>
           </div>
           <% if course.syllabus.present? %>
@@ -35,7 +36,7 @@ title: Teaching
   <!-- List for teaching resources -->
   <div class="teaching-resources" id="teachingresources">
     <% data.teaching.teaching_resources.each do |resource| %>
-      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+      <div class="flip-card">
         <div class="flip-card-inner">
 
           <!-- Front side information -->
@@ -54,7 +55,7 @@ title: Teaching
                 <%= image_tag resource.image, alt: "#{resource.title} screenshot", class: "teaching-card-img" %>
               <% end %>
               <% if resource.description %>
-                <p class="mt-2"><%= resource.description %></p>
+                <p><%= resource.description %></p>
               <% end %>
               <a class = "hover-smooth-underline" href="<%= resource.link %>" class="teaching-card-link">
                 Link

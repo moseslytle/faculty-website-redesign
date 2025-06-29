@@ -1,7 +1,8 @@
 /* Created 06/24/2025 by Joshua, teaching page css */
 /* Edited 06/26/2025 by Joshua, fix the bug of partially displayed images */
+/* Edited 06/28/2025 by Joshua, change the font to match the overall page design */
 .teaching-container {
-  font-family: var(--font-primary);
+  font-family: var(--font-mono);
   color: var(--text-primary);
   background-color: var(--bg-default);
   padding: 1rem 0;
@@ -9,7 +10,7 @@
 }
 
 .teaching-container > h2 {
-  font-family: var(--font-primary);
+  font-family: var(--font-mono);
   color: var(--primary);
   font-size: 2rem;
   margin: 0 0 1.5rem;

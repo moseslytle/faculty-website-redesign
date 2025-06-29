@@ -65,6 +65,8 @@
 html {
     font-size: 16px;
     scroll-behavior: smooth;
+    position: relative;
+    min-height: 100vh;
 }
 
 body {
@@ -132,4 +134,26 @@ body {
 .global-nav a:hover {
   color: var(--neutral);
   text-decoration: none;
+}
+
+.footer {
+    background-color: var(--primary);
+    color: var(--surface-active);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 3px solid #3498db;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.footer p {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.footer .copyright {
+    opacity: 0.9;
 }

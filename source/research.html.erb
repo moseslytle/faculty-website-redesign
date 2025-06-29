@@ -4,6 +4,7 @@ title: Research
 <!-- Created 06/24/2025 by Paulina Salazar - base HTML page that displays research and publications. -->
 <!-- Edited 06/25/2025 by Paulina Salazar - rewrote code so it is shorter, and site now shows all links. -->
 <!-- Edited 06/27/2025 by Paulina Salazar - rewrote comments to clarify shortened code. -->
+<!-- Edited 06/28/2025 by Moses Lytle  - added hover animations. -->
 <!-- Edited 06/28/2025 by Paulina Salazar - removed paragraph to validate code. -->
 
 <!-- research.yml -->
@@ -20,9 +21,9 @@ title: Research
 
   <!-- Keeping tab labels horizontal. -->
   <div class="research-tab-labels">
-    <label for="tab-intro">Intro & Joining Lab</label>
-    <label for="tab-papers">Selected Papers</label>
-    <label for="tab-pubs">All Publications</label>
+    <label class = "hover-smooth-lift" for="tab-intro">Intro & Joining Lab</label>
+    <label class = "hover-smooth-lift" for="tab-papers">Selected Papers</label>
+    <label class = "hover-smooth-lift" for="tab-pubs">All Publications</label>
   </div>
 
   <!-- Introduction & Joining Lab information -->
@@ -45,7 +46,7 @@ title: Research
          <li>
           <article>
             <h3>
-              <a href="<%= paper.title.url %>"><%= paper.title.label %></a>
+              <a class = "hover-smooth-underline" href="<%= paper.title.url %>"><%= paper.title.label %> </a>
             </h3>
             <p><strong>Authors:</strong> <%= paper.authors %></p>
             <p><strong>Conference:</strong> <%= paper.conference %></p>
@@ -58,7 +59,7 @@ title: Research
                 <% paper.see_also.each do |ref| %>
                   <li>
                     <%= ref.authors %> —
-                      <a href="<%= ref.url %>"><%= ref.label %></a> (<%= ref.conference %>)
+                      <a class = "hover-smooth-underline" href="<%= ref.url %>"><%= ref.label %></a> (<%= ref.conference %>)
                   </li>
                 <% end %>
               </ul>

@@ -2,19 +2,20 @@
 /* Edited 06/24/2025 by Paulina Salazar - styled tabs so they are grey when selected. */
 /* Edited 06/27/2025 by Paulina Salazar - renamed tabs-containers to specify they are only for research file, redesigned containers. */
 /* Edited 06/28/2025 by Paulina Salazar - centered tabs, grouped repetitive spacing, styled fonts. */
+/* Edited 06/28/2025 by Moses Lytle - changed fonts. */
 
 /* Styling research tabs.*/
 .research-tabs-container {
   display: flex;
   flex-direction: column;
-  font-family: var(--font-primary);
+  font-family: var(--font-mono);
   gap: 16px;
   margin: 24px 0 12px;
   align-items: center;
 }
 
 /* Radio buttons stay hidden. */
-.research-tabs-container > input[type="radio"] {
+.research-tabs-container>input[type="radio"] {
   display: none;
 }
 
@@ -25,7 +26,7 @@
   border: 1px solid var(--border-muted);
   background: var(--surface-default);
   border-radius: 6px;
-  font-family: var(--font-primary);
+  font-family: var(--font-mono);
   color: var(--text-primary);
   font-weight: 600;
   display: inline-block;
@@ -46,8 +47,8 @@
 }
 
 /* Clicked tab design. */
-input[type="radio"]:checked + label {
-  background: var(--surface-active); 
+input[type="radio"]:checked+label {
+  background: var(--surface-active);
   color: var(--text-primary);
   border-color: var(--border-strong);
 }
@@ -63,31 +64,35 @@ input[type="radio"]:checked + label {
 
 .content-section h2,
 .content-section h3 {
-  font-family: var(--font-heading); /* Uses your custom heading font */
-  color: var(--text-primary);       /* Or use --text-secondary if it's too strong */
+  font-family: var(--font-mono);
+  /* Uses your custom heading font */
+  color: var(--text-primary);
+  /* Or use --text-secondary if it's too strong */
 }
 
 /* Section of selected tab is displayed. */
-#tab-intro:checked ~ section #intro-section,
-#tab-papers:checked ~ section #selected-papers,
-#tab-pubs:checked ~ section #all-publications {
+#tab-intro:checked~section #intro-section,
+#tab-papers:checked~section #selected-papers,
+#tab-pubs:checked~section #all-publications {
   display: block;
   opacity: 1;
   animation: fadeIn 1s ease-in both;
 }
 
 /* Add spacing between parent and child section. */
-#intro-section > h3 {
+#intro-section>h3 {
   margin-top: 48px;
 }
 
 /* Add spacing between paper list in Selected Papers (with commentary) and between publication list in All Publications. */
-#selected-papers .papers-list > li, #all-publications ul > li {
+#selected-papers .papers-list>li,
+#all-publications ul>li {
   margin-bottom: 32px;
 }
 
 /* Add spacing below h2 in All Publications, Selected Papers (with commentary). */
-#all-publications > h2, #selected-papers > h2 {
+#all-publications>h2,
+#selected-papers>h2 {
   margin-bottom: 32px;
 }
 

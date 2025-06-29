@@ -1,6 +1,7 @@
 # Created 06/23/2025 by Paulina Salazar - saved the information from the Research and Publications to the YAML file.
 # Edited 06/26/2025 by Paulina Salazar - rewrote part of Joining the Lab to show hidden section in site.
 # Edited 06/28/2025 by MOses Lytle  -Animated link hover added.
+# Edited 06/28/2025 by Paulina Salazar - edited content in sub_section to validate code.
 
 id: "main-research"
 
@@ -26,48 +27,56 @@ research_sections:
        mixing aspects of machine learning with speech and language processing.
        
        If you are not an OSU student, but want to apply: see my note on the application process to OSU. If you are  current OSU student: 
-        <details style="display:inline;">
-          <summary>see the once you are at OSU section of my note. </summary>
+       <details style="display:inline;">
+        <summary>see the once you are at OSU section of my note. </summary>
+
           <p>
-          <br>
           <strong>If you are applying to Ohio State</strong><br>
            I apologize that I usually cannot give personalized responses to students who contact me about joining the lab, particularly those
            students applying to Ohio State who have not matriculated. You may feel free to contact me as I will be glad know that you are interested, 
            but you are likely to receive a form letter in response.
          </p>
+
          <p>
            <a class = "hover-smooth-underline" href="https://cse.osu.edu/graduate/cse-graduate-admissions">Click here for information on applying to Computer Science & Engineering at Ohio State.</a>
            Please note the application deadlines, particularly for fellowships.
          </p>
-         <br>
+
          <p>
            <strong>On the application process:</strong> complete application files are reviewed by a department-level committee before they are passed to the research areas;
            I  only see files that have made it through the department-level committee. There is a place on the form to indicate that you have contacted me which will help with routing. 
            However, the strongest case you can make is by making a strong, focused statement of purpose; this is read by multiple faculty members as we make recommendations for admission and funding.
            The admissions process takes several months. Research areas don't see folders until well into the new year (late January/early February).
          </p>
-         <br>
+
          <p>
            <strong> On funding:</strong> the department uses three sources of funding to help graduate students. Not all students are admitted with funding, unfortunately: we just don't have enough
            resources for everyone. Strong students are placed in a competition for university-level fellowship funding, which usually covers the first year.  The department also makes some offers with 
            Teaching Assistant (TA funding),  but these resources vary from year to year. Note that professors (like me) don't have the authority to make fellowship or TA offers. Professors do often have
             Research Assistantship positions (RA); these positions are often funded by using external research grants. However, I do not usually offer funding to incoming students; see the next section for details.
          </p>
-         <br>
+
          <p>
             <strong>If you are already admitted to/attending Ohio State</strong><br>
             Congratulations! We're glad to have you here. <br> As mentioned above, I rarely fund first year students in their first term at OSU. This is in part because the external funds available for RAships
             varies over time and I need to fund student currently in the lab first, and because I like to get to know students and their abilities before putting them into the main line of research.
             Students also have quite a large coursework committment in their first year;  managing that first term can be a challenge for some. It's also important for the student to know that they match my 
-            advising style. <br> The typical path for grad students to get to know me is to take one of the project-based courses and do well in that: <br>
-              <ul>
-                <li> CSE 5522: Advanced Artificial Intelligence
-                <li> CSE 5525: Foundations of Speech and Language Processing
-                <li> CSE 5539: Advanced Studies in Artificial Intelligence
-              </ul>
-            <br> Students who want to learn more about the area but get closed out of classes might want to enroll for 1 credit of my section of CSE 6539 (typically meets Monday @ 9:10). Students enrolling for credit will be
+            advising style. 
+         </p> 
+         <p>
+           The typical path for grad students to get to know me is to take one of the project-based courses and do well in that:
+         </p>
+
+          <ul>
+            <li> CSE 5522: Advanced Artificial Intelligence</li>
+            <li> CSE 5525: Foundations of Speech and Language Processing</li>
+            <li> CSE 5539: Advanced Studies in Artificial Intelligence</li>
+          </ul>
+
+          <p>
+            Students who want to learn more about the area but get closed out of classes might want to enroll for 1 credit of my section of CSE 6539 (typically meets Monday @ 9:10). Students enrolling for credit will be
             expected to be active participants and contribute to the presentation of papers in the literature.
-          </p>
+         </p>
         </details>
 
   - id: "papers"

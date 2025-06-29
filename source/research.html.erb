@@ -5,15 +5,13 @@ title: Research
 <!-- Edited 06/25/2025 by Paulina Salazar - rewrote code so it is shorter, and site now shows all links. -->
 <!-- Edited 06/27/2025 by Paulina Salazar - rewrote comments to clarify shortened code. -->
 <!-- Edited 06/28/2025 by Moses Lytle  - added hover animations. -->
+<!-- Edited 06/28/2025 by Paulina Salazar - removed paragraph to validate code. -->
 
 <!-- research.yml -->
 <% main_research = data.research %>
 <% intro_section = main_research.research_sections[0] %>
 <% papers_section = main_research.research_sections[1] %>
 <% sub = intro_section.sub_section[0] %>
-
-<!-- Imported CSS file -->
-<link rel="stylesheet" href="stylesheets/research.css" />
 
 <div class="research-tabs-container">
   <!-- Radio buttons used as tab selectors -->
@@ -32,10 +30,10 @@ title: Research
   <section>
     <div class="content-section fadeIn" id="intro-section">
       <h2><%= intro_section.label %></h2>
-      <p><%= intro_section.content.html_safe %></p>
+      <%= intro_section.content.html_safe %>
 
       <h3><%= sub.label %></h3>
-      <p><%= sub.content.html_safe %></p>
+      <%= sub.content.html_safe %>
     </div>
   
     <!-- Selected Papers information -->

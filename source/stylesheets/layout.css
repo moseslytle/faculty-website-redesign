@@ -137,12 +137,11 @@ body {
 }
 
 .footer {
-    background-color: var(--primary);
+    background-color: transparent;
     color: var(--surface-active);
     text-align: center;
     padding: 20px;
     font-size: 14px;
-    border-top: 3px solid #3498db;
     position: absolute;
     bottom: 0;
     left: 0;

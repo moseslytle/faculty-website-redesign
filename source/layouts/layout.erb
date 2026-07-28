@@ -23,11 +23,11 @@
   <body class="backdrop-lux-gradient">
     <nav class="global-nav">
       <ul>
-        <li><a href="<%= url_for("/") %>">Home</a></li>
-        <li><a href="<%= url_for("/about") %>">About</a></li>
-        <li><a href="<%= url_for("/research") %>">Research</a></li>
-        <li><a href="<%= url_for("/teaching") %>">Teaching</a></li>
-        <li><a href="<%= url_for("/students") %>">Students</a></li>
+        <li><a href="<%= site_path %>">Home</a></li>
+        <li><a href="<%= site_path("about") %>">About</a></li>
+        <li><a href="<%= site_path("research") %>">Research</a></li>
+        <li><a href="<%= site_path("teaching") %>">Teaching</a></li>
+        <li><a href="<%= site_path("students") %>">Students</a></li>
       </ul>
     </nav>
     <div class="adaptive-container">

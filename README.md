@@ -1,5 +1,15 @@
 # Project-4-Ruby-No-Fails
 
+## Deployment
+
+The site deploys to GitHub Pages automatically whenever changes are pushed to
+`main`. The deployment workflow publishes the Middleman `build` directory.
+
+Repository administrators must select **GitHub Actions** as the Pages source in
+**Settings → Pages** once. The deployed site is available at:
+
+https://moseslytle.github.io/faculty-website-redesign/
+
 # Description
 This website is a static academic homepage for Professor Eric Fosler-Lussier, built using the Middleman framework and styled with custom CSS. It features dynamic content rendered from YAML files, including research publications, teaching materials, student affiliations, and an interactive "About" section. The site is functional, visually polished, and demonstrates structured HTML, embedded Ruby, and advanced CSS techniques.
 
@@ -465,6 +475,5 @@ The goal of Sprint 3 is to apply and organize the global style ,adding header an
   - fixed font in containers
   - validated code, implemented fonts for tabs and sections
   - implemented fade-in animation and adaptive containers
-
 
 

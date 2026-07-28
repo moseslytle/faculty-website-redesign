@@ -3,6 +3,10 @@
 # Edited 06/28/2025 By Linus Xiong add some helper method for students page
 require_relative 'helpers/bibtex_helper'
 
+# GitHub Pages hosts this project below the repository name. Override with an
+# empty SITE_BASE_PATH when deploying to a custom domain.
+set :http_prefix, ENV.fetch('SITE_BASE_PATH', '/faculty-website-redesign')
+
 activate :autoprefixer do |prefix|
   prefix.browsers = "last 2 versions"
 end
@@ -25,6 +29,15 @@ activate :directory_indexes
 
 helpers do
   include BibtexHelper
+
+  # Build internal links that work both on project Pages and at a custom domain.
+  def site_path(path = '')
+    prefix = config[:http_prefix].to_s.chomp('/')
+    suffix = path.to_s.sub(%r{\A/+}, '').sub(%r{/+\z}, '')
+    return "#{prefix}/" if suffix.empty?
+
+    "#{prefix}/#{suffix}/"
+  end
 
   # a helper method to add all theme css file to layout
   def import_stylesheets_from_directory(directory)
